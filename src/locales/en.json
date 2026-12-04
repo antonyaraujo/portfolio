@@ -36,11 +36,14 @@
     "projects": {
         "title": "Projects",
         "tag": "Featured Project",
+        "viewProject": "View project",
+        "close": "Close",
+        "viewRepository": "View repository",
         "items": [
             {
-                "title": "Pokédex GO",
+                "title": "PokedexGo",
                 "description": "An interactive Pokédex with search by name or number, filters by type and generation, and details on stats and evolutions.",
-                "image": "/projects/pokedex.png",
+                "image": "/projects/pokedexgo.png",
                 "repo": "https://github.com/antonyaraujo/Pokedex",
                 "live": "https://apokedex.vercel.app/"
             },
