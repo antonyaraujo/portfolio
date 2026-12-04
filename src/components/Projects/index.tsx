@@ -61,7 +61,13 @@ export function Projects() {
                                 </div>
                             ) : (
                                 <a href={project.live || project.repo} target="_blank" rel="noopener noreferrer" className="block w-full md:w-1/2 relative group">
-                                    <img src={project.image} alt={project.title} className="w-full h-auto rounded-lg shadow-lg filter grayscale hover:grayscale-0 transition-all duration-300"/>
+                                    {project.image ? (
+                                        <img src={project.image} alt={project.title} className="w-full h-auto rounded-lg shadow-lg filter grayscale hover:grayscale-0 transition-all duration-300"/>
+                                    ) : (
+                                        <div className="flex aspect-video items-center justify-center rounded-lg bg-background shadow-lg">
+                                            <ExternalLink size={40} aria-hidden="true" />
+                                        </div>
+                                    )}
                                     <div className="absolute inset-0 bg-primary/30 group-hover:bg-transparent transition-all duration-300 rounded-lg"></div>
                                 </a>
                             )}

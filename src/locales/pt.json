@@ -38,6 +38,18 @@
         "tag": "Projeto em Destaque",
         "items": [
             {
+                "title": "Pokédex GO",
+                "description": "Pokédex interativa com busca por nome ou número, filtros por tipo e geração e detalhes sobre estatísticas e evoluções.",
+                "image": "/projects/pokedex.png",
+                "repo": "https://github.com/antonyaraujo/Pokedex",
+                "live": "https://apokedex.vercel.app/"
+            },
+            {
+                "title": "Observatório de Mobilidade FSA",
+                "description": "Portal dedicado à mobilidade urbana em Feira de Santana.",
+                "live": "https://observatoriomobilidadefsa.com.br/"
+            },
+            {
                 "title": "Plataforma Ecológico-Econômica de PE",
                 "description": "Interface web para a plataforma de Zoneamento Ecológico-Econômico de Pernambuco, com mapas interativos e dados geoespaciais.",
                 "image": "/projects/cabure.png",

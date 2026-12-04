@@ -38,6 +38,18 @@
         "tag": "Featured Project",
         "items": [
             {
+                "title": "Pokédex GO",
+                "description": "An interactive Pokédex with search by name or number, filters by type and generation, and details on stats and evolutions.",
+                "image": "/projects/pokedex.png",
+                "repo": "https://github.com/antonyaraujo/Pokedex",
+                "live": "https://apokedex.vercel.app/"
+            },
+            {
+                "title": "Observatório de Mobilidade FSA",
+                "description": "A portal dedicated to urban mobility in Feira de Santana.",
+                "live": "https://observatoriomobilidadefsa.com.br/"
+            },
+            {
                 "title": "Ecological-Economic Platform of PE",
                 "image": "/projects/cabure.png",
                 "live": "https://plataformaecope.cprh.pe.gov.br/",
