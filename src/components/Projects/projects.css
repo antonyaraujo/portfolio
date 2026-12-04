@@ -1,0 +1,30 @@
+.project-card {
+    perspective: 1000px;
+}
+
+.project-card-inner {
+    transform-style: preserve-3d;
+    transition: transform 450ms ease;
+}
+
+.project-card-front,
+.project-card-back {
+    backface-visibility: hidden;
+}
+
+.project-card-back,
+.project-card:focus-visible .project-card-inner {
+    transform: rotateY(180deg);
+}
+
+@media (hover: hover) {
+    .project-card:hover .project-card-inner {
+        transform: rotateY(180deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-card-inner {
+        transition: none;
+    }
+}

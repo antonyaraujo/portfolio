@@ -47,12 +47,22 @@
             {
                 "title": "Observatório de Mobilidade FSA",
                 "description": "Portal dedicado à mobilidade urbana em Feira de Santana.",
+                "icon": "/icons/obmob.png",
+                "image": "/projects/obmob.png",
                 "live": "https://observatoriomobilidadefsa.com.br/"
+            },
+            {
+                "title": "PegaBus",
+                "description": "Consulta de rotas de ônibus em Feira de Santana, no Observatório de Mobilidade FSA.",
+                "image": "/projects/pegabus.png",
+                "icon": "/icons/pegabus.png",
+                "live": "https://www.observatoriomobilidadefsa.com.br/pt/rotas"
             },
             {
                 "title": "Plataforma Ecológico-Econômica de PE",
                 "description": "Interface web para a plataforma de Zoneamento Ecológico-Econômico de Pernambuco, com mapas interativos e dados geoespaciais.",
                 "image": "/projects/cabure.png",
+                "icon": "/icons/plataformaecope.png",
                 "live": "https://plataformaecope.cprh.pe.gov.br/",
                 "repo": ""
             },
@@ -60,6 +70,7 @@
                 "title": "Programa Prioritário de Bioeconomia",
                 "description": "Portal informativo para o PPBio, apresentando notícias, publicações e dados sobre a bioeconomia na Amazônia.",
                 "image": "/projects/ppbio.png",
+                "icon": "/icons/ppbio.svg",
                 "live": "https://bioeconomia.org.br/noticias/",
                 "repo": ""
             },

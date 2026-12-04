@@ -47,17 +47,28 @@
             {
                 "title": "Observatório de Mobilidade FSA",
                 "description": "A portal dedicated to urban mobility in Feira de Santana.",
+                "icon": "/icons/obmob.png",
+                "image": "/projects/obmob.png",
                 "live": "https://observatoriomobilidadefsa.com.br/"
+            },
+            {
+                "title": "PegaBus",
+                "description": "A tool for looking up bus routes in Feira de Santana, part of the FSA Mobility Observatory.",
+                "image": "/projects/pegabus.png",
+                "icon": "/icons/pegabus.png",
+                "live": "https://www.observatoriomobilidadefsa.com.br/pt/rotas"
             },
             {
                 "title": "Ecological-Economic Platform of PE",
                 "image": "/projects/cabure.png",
+                "icon": "/icons/plataformaecope.png",
                 "live": "https://plataformaecope.cprh.pe.gov.br/",
                 "description": "Web interface for the Ecological-Economic Zoning platform of Pernambuco, with interactive maps and geospatial data."
             },
             {
                 "title": "Priority Program for Bioeconomy - PPBio",
                 "image": "/projects/ppbio.png",
+                "icon": "/icons/ppbio.svg",
                 "live": "https://bioeconomia.org.br/noticias/",
                 "description": "Informative portal for PPBio, presenting news, publications and data on the bioeconomy in the Amazon."
             },

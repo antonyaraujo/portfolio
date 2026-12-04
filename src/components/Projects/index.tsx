@@ -4,6 +4,38 @@ import { motion, Variants } from "framer-motion";
 import { Github, ExternalLink, Presentation } from 'lucide-react';
 import { SlideModal } from "../SlideModal";
 
+import "./projects.css";
+
+type Project = {
+    title: string;
+    description: string;
+    icon?: string;
+    image?: string;
+    live?: string;
+    repo?: string;
+};
+
+function ProjectArtwork({ project }: { project: Project }) {
+    return (
+        <div className="project-card-inner relative rounded-lg shadow-lg" aria-hidden="true">
+            <div className="project-card-front absolute inset-0 flex items-center justify-center rounded-lg bg-primary p-6 text-center text-2xl font-bold text-white">
+                {project.icon ? (
+                    <img src={project.icon} alt="" className="h-24 w-3/4 object-contain brightness-0 invert" />
+                ) : project.title}
+            </div>
+            <div className="project-card-back overflow-hidden rounded-lg bg-background">
+                {project.image ? (
+                    <img src={project.image} alt="" className="h-auto w-full" />
+                ) : (
+                    <div className="flex aspect-video items-center justify-center">
+                        <ExternalLink size={40} />
+                    </div>
+                )}
+            </div>
+        </div>
+    );
+}
+
 export function Projects() {
     const { t } = useTranslation();
     const [isModalOpen, setIsModalOpen] = useState(false);
@@ -48,27 +80,19 @@ export function Projects() {
                      {t('projects.title')}
                 </motion.h2>
                 <div className="space-y-20">
-                    {(t('projects.items', { returnObjects: true }) as any[]).map((project, index) => (
+                    {(t('projects.items', { returnObjects: true }) as Project[]).map((project, index) => (
                         <motion.div 
                             key={index} 
                             variants={itemVariants}
                             className={`flex flex-col md:flex-row items-center gap-8 ${index % 2 !== 0 ? 'md:flex-row-reverse' : ''}`}>
                             
                             {project.title === 'Buson' ? (
-                                <div className="block w-full md:w-1/2 relative group">
-                                    <img src={project.image} alt={project.title} className="w-full h-auto rounded-lg shadow-lg filter grayscale hover:grayscale-0 transition-all duration-300"/>
-                                    <div className="absolute inset-0 bg-primary/30 group-hover:bg-transparent transition-all duration-300 rounded-lg"></div>
+                                <div className="project-card w-full md:w-1/2">
+                                    <ProjectArtwork project={project} />
                                 </div>
                             ) : (
-                                <a href={project.live || project.repo} target="_blank" rel="noopener noreferrer" className="block w-full md:w-1/2 relative group">
-                                    {project.image ? (
-                                        <img src={project.image} alt={project.title} className="w-full h-auto rounded-lg shadow-lg filter grayscale hover:grayscale-0 transition-all duration-300"/>
-                                    ) : (
-                                        <div className="flex aspect-video items-center justify-center rounded-lg bg-background shadow-lg">
-                                            <ExternalLink size={40} aria-hidden="true" />
-                                        </div>
-                                    )}
-                                    <div className="absolute inset-0 bg-primary/30 group-hover:bg-transparent transition-all duration-300 rounded-lg"></div>
+                                <a href={project.live || project.repo} target="_blank" rel="noopener noreferrer" aria-label={project.title} className="project-card block w-full rounded-lg md:w-1/2">
+                                    <ProjectArtwork project={project} />
                                 </a>
                             )}
 
