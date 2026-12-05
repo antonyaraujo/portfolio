@@ -63,6 +63,7 @@
                 "contribution": "I integrated PokéAPI into the catalog and worked on the move and evolution views.",
                 "title": "PokedexGo",
                 "description": "An interactive Pokédex with search by name or number, filters by type and generation, and details on stats and evolutions.",
+                "icon": "/icons/pokedex.png",
                 "image": "/projects/pokedexgo.png",
                 "repo": "https://github.com/antonyaraujo/Pokedex",
                 "live": "https://apokedex.vercel.app/"
@@ -121,6 +122,7 @@
                 "contribution": "I led architecture decisions and developed dashboards, interfaces, and backend services.",
                 "title": "BusOn",
                 "description": "A complete platform that enables the purchase and sale of tickets and business management for bus companies.",
+                "icon": "/icons/BusOn.png",
                 "image": "/projects/buson-image.png",
                 "live": "https://docs.google.com/presentation/d/1twAvl5o1nvsx7pcTRBta2idUnt2apYAk57PMobHC8B8/edit?usp=sharing"                
             }

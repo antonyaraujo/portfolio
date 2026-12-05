@@ -190,15 +190,15 @@
 }
 
 .hero-copy {
-    padding-top: clamp(6.75rem, 10vw, 9rem);
+    padding-top: clamp(6.5rem, 9vw, 8rem);
     padding-bottom: clamp(2.75rem, 6vw, 5rem);
 }
 
 .hero h1 {
-    font-size: clamp(3rem, 9vw, 8.5rem);
+    font-size: clamp(2.25rem, 5vw, 4.75rem);
     font-weight: 700;
-    letter-spacing: -.08em;
-    line-height: .95;
+    letter-spacing: -.065em;
+    line-height: 1.05;
     text-wrap: balance;
 }
 
@@ -206,7 +206,7 @@
     max-width: 35ch;
     margin-top: clamp(.8rem, 2vw, 1.4rem);
     color: #d7e3ff;
-    font-size: clamp(1.15rem, 2.55vw, 2.15rem);
+    font-size: clamp(1.125rem, 2.15vw, 1.75rem);
     font-weight: 600;
     letter-spacing: -.035em;
     line-height: 1.2;

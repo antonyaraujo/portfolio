@@ -122,7 +122,7 @@ export function Projects() {
                      {t('projects.title')}
                 </motion.h2>
                 {editorialProjects.map(({ project, index }) => (
-                    <motion.article id={"project-" + project.id} key={project.id} variants={itemVariants} className="mb-10 grid items-center gap-6 border-y border-[#252c3a] py-6 md:grid-cols-[2fr_1fr] md:gap-9">
+                    <motion.article id={"project-" + project.id} key={project.id} variants={itemVariants} className="mb-10 grid items-center gap-6 py-6 md:grid-cols-[2fr_1fr] md:gap-9">
                         <img src={project.image} alt="" loading="lazy" className="w-full rounded-lg" />
                         <div>
                             <h3 className="text-4xl font-bold tracking-tight sm:text-5xl">{project.title}</h3>
