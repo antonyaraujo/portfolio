@@ -11,7 +11,7 @@ export const experiences: ExperienceProps[] = [
     position: 'Desenvolvedor Front-end Pleno na Softplus',
     description:
       'Desenvolvimento de um sistema ACS (Auto-Configuration System), solução responsável pelo gerenciamento de dispositivos de rede para provedores de internet. Contribuí na criação de interfaces e funcionalidades voltadas ao controle, monitoramento, diagnóstico e correção de equipamentos, apoiando a automação de processos e a melhoria da eficiência operacional da rede, fazendo uso de protoclos como o TR-069 e TR-181.',
-    date: 'Mai 2025 - Atualmente',
+    date: 'Maio 2025 - Out 2026',
     image: '/companies/softplus.png',
     link: 'https://www.linkedin.com/company/softplus-tec',
   },

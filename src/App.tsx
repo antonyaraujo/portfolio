@@ -1,4 +1,5 @@
 import { Contact } from "./components/Contact";
+import { Education } from "./components/Education";
 import { Experience } from "./components/Experience";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
@@ -15,9 +16,12 @@ export default function App() {
 
       <main className="relative z-10">
         <Hero />
-        <Experience />
         <Projects />
+        <img className="editorial-texture editorial-texture-wave" src="/portfolio-blue-wave.png" alt="" width={1920} height={1080} loading="lazy" decoding="async" />
+        <Experience />
+        <Education />
         <Skills />
+        <img className="editorial-texture editorial-texture-arcs" src="/portfolio-blue-arcs.png" alt="" width={1920} height={1080} loading="lazy" decoding="async" />
         <Contact />
         <footer className="editorial-shell flex flex-wrap items-center justify-between gap-4 border-t border-[#252c3a] py-6 text-sm text-text/75">
           <a href="#top" className="hover:text-primary">antony.dev</a>

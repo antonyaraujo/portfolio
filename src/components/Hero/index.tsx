@@ -19,8 +19,7 @@ export function Hero() {
                     </a>
                 </div>
             </div>
-            <div className="hero-portrait">
-                <img src="/avatar.png" alt="Antony Araújo" fetchPriority="high" />
+            <div className="hero-texture">
                 <p className="hero-status">{t('hero.available')}</p>
             </div>
         </section>

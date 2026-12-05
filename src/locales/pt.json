@@ -8,18 +8,28 @@
         "available": "Disponível para projetos"
     },
     "navbar":{
+        "navigation": "Navegação principal",
+        "language": "Idioma",
+        "openMenu": "Abrir menu",
+        "closeMenu": "Fechar menu",
+        "resume": "Currículo",
         "experience": "Experiência",
         "projects": "Projetos",
+        "education": "Formação acadêmica",
         "skills": "Habilidades",
         "contact": "Contato"
+    },
+    "education": {
+        "uefs": "Bacharelado em Engenharia de Computação",
+        "ifba": "Técnico em Informática"
     },
     "experiences": {
         "title": "Experiência Profissional",
         "items": [
             {
                 "position": "Engenheiro de Software (Full Stack)",
-                "date": "Maio 2025 - Presente",
-                "description": "Desenvolvo e mantenho um sistema de autoconfiguração (ACS), criando tanto as APIs de backend para gerenciamento de dispositivos quanto as interfaces de frontend com React, para otimizar a experiência do usuário."
+                "date": "Maio 2025 - Out 2026",
+                "description": "Desenvolvi e mantive um sistema de autoconfiguração (ACS), criando tanto as APIs de backend para gerenciamento de dispositivos quanto as interfaces de frontend com React, para otimizar a experiência do usuário."
             },
             {
                 "position": "Engenheiro de Software",
@@ -34,6 +44,7 @@
         ]
     },
     "projects": {
+        "technologies": "Tecnologias utilizadas",
         "title": "Projetos Selecionados",
         "tag": "Projeto em Destaque",
         "viewProject": "Ver projeto",
@@ -41,6 +52,7 @@
         "viewRepository": "Ver repositório",
         "items": [
             {
+                "id": "pokedexgo",
                 "title": "PokedexGo",
                 "description": "Pokédex interativa com busca por nome ou número, filtros por tipo e geração e detalhes sobre estatísticas e evoluções.",
                 "image": "/projects/pokedexgo.png",
@@ -48,6 +60,7 @@
                 "live": "https://apokedex.vercel.app/"
             },
             {
+                "id": "observatorio",
                 "title": "Observatório de Mobilidade FSA",
                 "description": "Portal dedicado à mobilidade urbana em Feira de Santana.",
                 "icon": "/icons/obmob.png",
@@ -55,6 +68,7 @@
                 "live": "https://observatoriomobilidadefsa.com.br/"
             },
             {
+                "id": "pegabus",
                 "title": "PegaBus",
                 "description": "Consulta de rotas de ônibus em Feira de Santana, no Observatório de Mobilidade FSA.",
                 "image": "/projects/pegabus.png",
@@ -62,6 +76,7 @@
                 "live": "https://www.observatoriomobilidadefsa.com.br/pt/rotas"
             },
             {
+                "id": "plataformaecope",
                 "title": "Plataforma Ecológico-Econômica de PE",
                 "description": "Interface web para a plataforma de Zoneamento Ecológico-Econômico de Pernambuco, com mapas interativos e dados geoespaciais.",
                 "image": "/projects/cabure.png",
@@ -70,6 +85,7 @@
                 "repo": ""
             },
             {
+                "id": "ppbio",
                 "title": "Programa Prioritário de Bioeconomia",
                 "description": "Portal informativo para o PPBio, apresentando notícias, publicações e dados sobre a bioeconomia na Amazônia.",
                 "image": "/projects/ppbio.png",
@@ -78,6 +94,7 @@
                 "repo": ""
             },
             {
+                "id": "willfall",
                 "title": "WillFall.NET - Simulador de Redes",
                 "description": "Ferramenta de simulação de topologias de rede desenvolvida em Java, permitindo a análise de conectividade e falhas.",
                 "image": "https://raw.githubusercontent.com/antonyaraujo/WillFall.NET/refs/heads/master/img06.png",
@@ -85,6 +102,7 @@
                 "repo": "https://github.com/antonyaraujo/WillFall.NET"
             },
             {
+                "id": "buson",
                 "title": "BusOn",
                 "description": "Uma plataforma completa que permite a compra e venda de passagens e gerenciamento de negócio para companhias rodoviárias.",
                 "image": "/projects/buson-image.png",

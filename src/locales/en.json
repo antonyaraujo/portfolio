@@ -8,18 +8,28 @@
         "available": "Available for projects"
     },
     "navbar":{
+        "navigation": "Main navigation",
+        "language": "Language",
+        "openMenu": "Open menu",
+        "closeMenu": "Close menu",
+        "resume": "Résumé",
         "experience": "Experience",
         "projects": "Projects",
+        "education": "Education",
         "skills": "Skills",
         "contact": "Contact"
+    },
+    "education": {
+        "uefs": "Bachelor’s in Computer Engineering",
+        "ifba": "Technical Program in Information Technology"
     },
     "experiences": {
         "title": "Experience",
         "items": [
             {
                 "position": "Software Engineer (Full Stack)",
-                "date": "May 2025 - Present",
-                "description": "I develop and maintain an Auto-Configuration System (ACS), creating both the backend APIs for device management and the frontend interfaces with React to optimize the user experience."
+                "date": "May 2025 - Oct 2026",
+                "description": "I developed and maintained an Auto-Configuration System (ACS), creating both the backend APIs for device management and the frontend interfaces with React to optimize the user experience."
             },
             {
                 "position": "Software Engineer",
@@ -34,6 +44,7 @@
         ]
     },
     "projects": {
+        "technologies": "Technologies used",
         "title": "Projects",
         "tag": "Featured Project",
         "viewProject": "View project",
@@ -41,6 +52,7 @@
         "viewRepository": "View repository",
         "items": [
             {
+                "id": "pokedexgo",
                 "title": "PokedexGo",
                 "description": "An interactive Pokédex with search by name or number, filters by type and generation, and details on stats and evolutions.",
                 "image": "/projects/pokedexgo.png",
@@ -48,6 +60,7 @@
                 "live": "https://apokedex.vercel.app/"
             },
             {
+                "id": "observatorio",
                 "title": "Observatório de Mobilidade FSA",
                 "description": "A portal dedicated to urban mobility in Feira de Santana.",
                 "icon": "/icons/obmob.png",
@@ -55,6 +68,7 @@
                 "live": "https://observatoriomobilidadefsa.com.br/"
             },
             {
+                "id": "pegabus",
                 "title": "PegaBus",
                 "description": "A tool for looking up bus routes in Feira de Santana, part of the FSA Mobility Observatory.",
                 "image": "/projects/pegabus.png",
@@ -62,6 +76,7 @@
                 "live": "https://www.observatoriomobilidadefsa.com.br/pt/rotas"
             },
             {
+                "id": "plataformaecope",
                 "title": "Ecological-Economic Platform of PE",
                 "image": "/projects/cabure.png",
                 "icon": "/icons/plataformaecope.png",
@@ -69,6 +84,7 @@
                 "description": "Web interface for the Ecological-Economic Zoning platform of Pernambuco, with interactive maps and geospatial data."
             },
             {
+                "id": "ppbio",
                 "title": "Priority Program for Bioeconomy - PPBio",
                 "image": "/projects/ppbio.png",
                 "icon": "/icons/ppbio.svg",
@@ -76,12 +92,14 @@
                 "description": "Informative portal for PPBio, presenting news, publications and data on the bioeconomy in the Amazon."
             },
             {
+                "id": "willfall",
                 "title": "WillFall.NET - Network Simulator (Java)",
                 "image": "https://raw.githubusercontent.com/antonyaraujo/WillFall.NET/refs/heads/master/img06.png",
                 "repo": "https://github.com/antonyaraujo/WillFall.NET",
                 "description": "A network topology simulation tool developed in Java, enabling connectivity and fault analysis."
             },
             {
+                "id": "buson",
                 "title": "BusOn",
                 "description": "A complete platform that enables the purchase and sale of tickets and business management for bus companies.",
                 "image": "/projects/buson-image.png",

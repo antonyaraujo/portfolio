@@ -1,10 +1,37 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { motion, Variants } from "framer-motion";
-import { Github, ExternalLink, X } from 'lucide-react';
+import { Github, ExternalLink, Sparkles, X } from 'lucide-react';
+import { FaJava } from "react-icons/fa";
+import { SiVuedotjs, SiVite, SiReact, SiNextdotjs, SiTurso, SiMapbox, SiContentful, SiLaravel, SiMysql } from "react-icons/si";
 import "./projects.css";
 
+const technologyIcons = {
+    "Vue": SiVuedotjs,
+    "Vite": SiVite,
+    "React": SiReact,
+    "Next.js": SiNextdotjs,
+    "Turso": SiTurso,
+    "Antigravity": Sparkles,
+    "Mapbox": SiMapbox,
+    "Contentful": SiContentful,
+    "Java": FaJava,
+    "Laravel": SiLaravel,
+    "MySQL": SiMysql,
+};
+
+const projectTechnologies = {
+    pokedexgo: ["Vue", "Vite"],
+    observatorio: ["React", "Next.js", "Turso", "Contentful", "Antigravity"],
+    pegabus: ["React", "Next.js", "Turso", "Mapbox", "Antigravity"],
+    plataformaecope: ["React"],
+    ppbio: ["React"],
+    willfall: ["Java"],
+    buson: ["Laravel", "MySQL"],
+} satisfies Record<string, (keyof typeof technologyIcons)[]>;
+
 type Project = {
+    id: keyof typeof projectTechnologies;
     title: string;
     description: string;
     icon?: string;
@@ -15,13 +42,13 @@ type Project = {
 
 function ProjectArtwork({ project }: { project: Project }) {
     return (
-        <div className="project-card-inner relative aspect-video w-full " aria-hidden="true">
-            <div className="project-card-front absolute inset-0 flex items-center justify-center bg-[#173888] p-6 text-center text-2xl font-bold text-white">
+        <div className="project-card-inner relative aspect-video w-full" aria-hidden="true">
+            <div className="project-card-front absolute inset-0 flex items-center justify-center rounded-lg bg-[#5271ad] p-6 text-center text-2xl font-bold text-white">
                 {project.icon ? (
                     <img src={project.icon} alt="" className="h-24 w-3/4 object-contain brightness-0 invert" />
                 ) : project.title}
             </div>
-            <div className="project-card-back absolute inset-0 overflow-hidden bg-light-background">
+            <div className="project-card-back absolute inset-0 overflow-hidden rounded-lg bg-light-background">
                 {project.image ? (
                     <img src={project.image} alt="" className="h-full w-full object-contain" />
                 ) : (
@@ -69,24 +96,31 @@ export function Projects() {
                 </motion.h2>
                 <div className="grid grid-cols-1 gap-x-4 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
                     {projects.map((project, index) => (
-                        <motion.button
-                            key={project.live || project.repo || project.title}
-                            type="button"
-                            variants={itemVariants}
-                            aria-label={project.title}
-                            aria-haspopup="dialog"
-                            className="project-card block w-full text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
-                            onClick={() => {
-                                setSelectedIndex(index);
-                                dialogRef.current?.showModal();
-                            }}
-                        >
-                            <ProjectArtwork project={project} />
-                            <span className="mt-3 flex items-start justify-between gap-3 border-t border-[#252c3a] pt-3 text-sm font-semibold">
-                                {project.title}
-                                <ExternalLink size={15} className="shrink-0 text-primary" aria-hidden="true" />
-                            </span>
-                        </motion.button>
+                        <motion.div key={project.id} variants={itemVariants}>
+                            <button
+                                type="button"
+                                aria-label={project.title}
+                                aria-haspopup="dialog"
+                                className="project-card block w-full rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+                                onClick={() => {
+                                    setSelectedIndex(index);
+                                    dialogRef.current?.showModal();
+                                }}
+                            >
+                                <ProjectArtwork project={project} />
+                            </button>
+                            <ul className="mt-3 flex flex-wrap items-center gap-2" aria-label={t("projects.technologies")}>
+                                {projectTechnologies[project.id].map((technology) => {
+                                    const Icon = technologyIcons[technology];
+                                    return (
+                                        <li key={technology} title={technology} className="grid h-9 w-9 place-items-center rounded-md border border-[#303a50] text-primary">
+                                            <Icon size={18} aria-hidden="true" />
+                                            <span className="sr-only">{technology}</span>
+                                        </li>
+                                    );
+                                })}
+                            </ul>
+                        </motion.div>
                     ))}
                 </div>
             </motion.div>
