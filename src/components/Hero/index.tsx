@@ -5,8 +5,8 @@ export function Hero() {
     const { t } = useTranslation();
 
     return (
-        <section id="top" className="hero editorial-shell" aria-labelledby="hero-title">
-            <div className="hero-copy">
+        <section id="top" className="hero" aria-labelledby="hero-title">
+            <div className="hero-copy editorial-shell">
                 <p className="hero-role">{t('hero.subtitle')}</p>
                 <h1 id="hero-title">{t('hero.title')}</h1>
                 <p className="hero-description">{t('hero.description')}</p>
@@ -18,9 +18,6 @@ export function Hero() {
                         {t('hero.button')} <ArrowUpRight size={17} aria-hidden="true" />
                     </a>
                 </div>
-            </div>
-            <div className="hero-texture">
-                <p className="hero-status">{t('hero.available')}</p>
             </div>
         </section>
     );

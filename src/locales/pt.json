@@ -4,8 +4,7 @@
         "title": "Antony Araújo.",
         "subtitle": "Eu desenvolvo soluções para a web.",
         "description": "Como Engenheiro de Software, eu crio soluções digitais de ponta a ponta. Minha expertise vai do desenvolvimento de interfaces com React e Next.js até a construção de APIs robustas e sistemas de backend com Node.js, Java e PHP.",
-        "button": "Vamos Conversar",
-        "available": "Disponível para projetos"
+        "button": "Vamos criar algo juntos"
     },
     "navbar":{
         "navigation": "Navegação principal",

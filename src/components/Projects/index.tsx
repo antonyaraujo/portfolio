@@ -43,7 +43,7 @@ type Project = {
 function ProjectArtwork({ project }: { project: Project }) {
     return (
         <div className="project-card-inner relative aspect-video w-full" aria-hidden="true">
-            <div className="project-card-front absolute inset-0 flex items-center justify-center rounded-lg bg-[#5271ad] p-6 text-center text-2xl font-bold text-white">
+            <div className="project-card-front absolute inset-0 flex items-center justify-center rounded-lg bg-[#162b56] p-6 text-center text-2xl font-bold text-white">
                 {project.icon ? (
                     <img src={project.icon} alt="" className="h-24 w-3/4 object-contain brightness-0 invert" />
                 ) : project.title}

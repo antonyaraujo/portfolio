@@ -37,7 +37,7 @@ export function Experience() {
                             variants={itemVariants}
                             whileHover={{
                                 scale: 1.03,
-                                boxShadow: '0 0 25px rgba(0, 255, 149, 0.2)',
+                                boxShadow: '0 0 25px rgba(88, 136, 255, 0.24)',
                                 transition: { duration: 0.3 }
                             }}
                             className="border-t border-[#252c3a] py-6">

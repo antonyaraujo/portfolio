@@ -150,13 +150,53 @@
 }
 
 
-.hero {
-    display: grid;
-    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+.site-header {
+    border-top: 2px solid #5888ff;
+}
+
+.site-brand {
+    display: inline-flex;
     align-items: center;
-    gap: clamp(1.75rem, 5vw, 5rem);
-    padding-top: clamp(7rem, 12vw, 11rem);
-    padding-bottom: clamp(3.5rem, 9vw, 8rem);
+    min-height: 2.75rem;
+}
+
+.site-brand::before {
+    width: .52rem;
+    height: .52rem;
+    margin-right: .65rem;
+    background: #86adff;
+    content: "";
+}
+
+.site-navigation a:not(.site-resume):hover {
+    text-decoration: underline;
+    text-underline-offset: .4em;
+}
+
+.site-navigation .site-resume {
+    border: 1px solid #5271ad;
+    padding: .55rem .75rem;
+    color: #e8eeff;
+    background: #182c56;
+}
+
+.site-navigation .site-resume:hover {
+    border-color: #86adff;
+    background: #243f76;
+}
+
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    background:
+        radial-gradient(ellipse at 88% 76%, #183f9e70, transparent 53%),
+        radial-gradient(ellipse at 100% 45%, #0e204d, transparent 61%);
+}
+
+.hero-copy {
+    padding-top: clamp(8rem, 13vw, 12rem);
+    padding-bottom: clamp(4rem, 9vw, 8rem);
 }
 
 .hero-role {
@@ -169,11 +209,12 @@
 }
 
 .hero h1 {
-    font-size: clamp(3.35rem, 8.6vw, 8.5rem);
+    font-size: clamp(3.15rem, 10vw, 9rem);
     font-weight: 700;
     letter-spacing: -.085em;
     line-height: .89;
     text-wrap: balance;
+    max-width: 12ch;
 }
 
 .hero-description {
@@ -209,24 +250,6 @@
 .editorial-button:hover { background: #285de9; }
 .editorial-link:hover { color: #86adff; }
 
-.hero-texture {
-    position: relative;
-    isolation: isolate;
-    aspect-ratio: 1 / 1.04;
-    overflow: hidden;
-    background: #071631 url('/portfolio-blue.png') 55% center / cover no-repeat;
-}
-
-.hero-status {
-    position: absolute;
-    inset: auto 0 0;
-    padding: .85rem 1rem;
-    border-top: 1px solid #ffffff38;
-    background: #060a16e6;
-    font-size: .75rem;
-    letter-spacing: .04em;
-}
-
 .editorial-texture {
     display: block;
     width: 100%;
@@ -243,11 +266,6 @@
 .editorial-texture-arcs {
     object-position: center 38%;
     opacity: .7;
-}
-
-@media (max-width: 767px) {
-    .hero { grid-template-columns: 1fr; }
-    .hero-texture { aspect-ratio: 4 / 3; }
 }
 
 @media (prefers-reduced-motion: reduce) {

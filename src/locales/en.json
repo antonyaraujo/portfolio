@@ -4,8 +4,7 @@
         "title": "Antony Araújo.",
         "subtitle": "I develop solutions for the web.",
         "description": "As a Software Engineer, I create end-to-end digital solutions. My expertise ranges from developing user interfaces with React and Next.js to building robust APIs and backend systems with Node.js, Java, and PHP.",
-        "button": "Get in touch",
-        "available": "Available for projects"
+        "button": "Let’s build something together"
     },
     "navbar":{
         "navigation": "Main navigation",
