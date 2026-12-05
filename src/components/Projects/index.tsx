@@ -84,8 +84,10 @@ export function Projects() {
     const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
     const dialogRef = useRef<HTMLDialogElement>(null);
     const projects = t('projects.items', { returnObjects: true }) as Project[];
-    const featuredIndex = projects.findIndex((project) => project.id === "pegabus");
-    const featuredProject = projects[featuredIndex];
+    const editorialProjects = ["pegabus", "plataformaecope"].flatMap((id) => {
+        const index = projects.findIndex((project) => project.id === id);
+        return index < 0 ? [] : [{ project: projects[index], index }];
+    });
     const openProject = (index: number) => {
         setSelectedIndex(index);
         dialogRef.current?.showModal();
@@ -119,21 +121,23 @@ export function Projects() {
                     className="editorial-heading">
                      {t('projects.title')}
                 </motion.h2>
-                {featuredProject && (
-                    <motion.article variants={itemVariants} className="mb-10 grid items-center gap-6 border-y border-[#252c3a] py-6 md:grid-cols-[2fr_1fr] md:gap-9">
-                        <img src={featuredProject.image} alt="" width={1280} height={720} loading="lazy" className="w-full rounded-lg" />
+                {editorialProjects.map(({ project, index }) => (
+                    <motion.article id={"project-" + project.id} key={project.id} variants={itemVariants} className={project.id === "pegabus"
+                        ? "mb-10 grid items-center gap-6 border-y border-[#252c3a] py-6 md:grid-cols-[2fr_1fr] md:gap-9"
+                        : "mb-10 grid items-center gap-6 border-b border-[#252c3a] pb-8 md:grid-cols-[1fr_2fr] md:gap-9"}>
+                        <img src={project.image} alt="" loading="lazy" className={project.id === "pegabus" ? "w-full rounded-lg" : "w-full rounded-lg md:order-2"} />
                         <div>
-                            <h3 className="text-4xl font-bold tracking-tight sm:text-5xl">{featuredProject.title}</h3>
-                            <p className="mt-3 max-w-sm leading-relaxed text-text/75">{featuredProject.description}</p>
-                            <ProjectTechnologies project={featuredProject} label={t("projects.technologies")} />
-                            <button type="button" className="editorial-button mt-5" aria-haspopup="dialog" onClick={() => openProject(featuredIndex)}>
+                            <h3 className="text-4xl font-bold tracking-tight sm:text-5xl">{project.title}</h3>
+                            <p className="mt-3 max-w-sm leading-relaxed text-text/75">{project.description}</p>
+                            <ProjectTechnologies project={project} label={t("projects.technologies")} />
+                            <button type="button" className="editorial-button mt-5" aria-haspopup="dialog" onClick={() => openProject(index)}>
                                 {t("projects.viewDetails")} <ArrowUpRight size={17} aria-hidden="true" />
                             </button>
                         </div>
                     </motion.article>
-                )}
+                ))}
                 <div className="grid grid-cols-1 gap-x-4 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
-                    {projects.map((project, index) => project.id !== "pegabus" && (
+                    {projects.map((project, index) => !editorialProjects.some((feature) => feature.index === index) && (
                         <motion.div key={project.id} variants={itemVariants}>
                             <button
                                 type="button"

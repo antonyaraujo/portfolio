@@ -270,11 +270,51 @@
     content: "";
 }
 
-.editorial-texture-arcs {
-    object-position: center 38%;
-    opacity: .7;
+.editorial-texture-interface {
+    object-position: center 46%;
+    filter: grayscale(1) brightness(.42) sepia(1) hue-rotate(178deg) saturate(2);
+    opacity: .75;
 }
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
+}
+
+.hero-layout {
+    display: grid;
+    align-items: center;
+    gap: clamp(1.75rem, 4vw, 4rem);
+}
+
+@media (min-width: 850px) {
+    .hero-layout { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+    .hero-layout h1 { font-size: clamp(3.5rem, 6.65vw, 7rem); }
+}
+
+.hero-route {
+    overflow: hidden;
+    border: 1px solid #303a50;
+    border-radius: .5rem;
+    background: #0d162a;
+}
+
+.hero-route-map { background: #17315e; }
+.hero-route-base { opacity: .48; mix-blend-mode: luminosity; }
+.hero-route-points { fill: #dce8ff; stroke: #1e4cb6; stroke-width: 2; }
+
+.hero-route-line {
+    fill: none;
+    stroke: #8ab5ff;
+    stroke-width: 3;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    stroke-dasharray: 4 6;
+    opacity: 0;
+    transition: opacity 260ms ease;
+}
+
+.hero-route-line.is-visible { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-route-line { transition: none; }
 }

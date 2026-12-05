@@ -31,7 +31,7 @@ export function Experience() {
                     {t('experiences.title')}
                 </motion.h2>
                 <div>
-                    {(t('experiences.items', { returnObjects: true }) as any[]).map((item, index) => (
+                    {(t('experiences.items', { returnObjects: true }) as { position: string; date: string; description: string; decision: string }[]).map((item, index) => (
                         <motion.div
                             key={index}
                             variants={itemVariants}
@@ -46,6 +46,9 @@ export function Experience() {
                                 <p className="text-sm text-primary">{item.date}</p>
                             </div>
                             <p className="max-w-3xl leading-relaxed text-text/75">{item.description}</p>
+                            <p className="mt-4 max-w-3xl border-l border-primary/50 pl-4 text-sm leading-relaxed text-text/80">
+                                <strong className="text-primary">{t("experiences.decision")}</strong>{" "}{item.decision}
+                            </p>
                         </motion.div>
                     ))}
                 </div>

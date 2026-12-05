@@ -1,5 +1,8 @@
 {
     "hero": {
+        "exploreRoute": "Explorar trajeto",
+        "hideRoute": "Ocultar trajeto",
+        "routeDecision": "Trajeto ilustrativo. No PegaBus, o cálculo considera o sentido de cada linha para encontrar opções de embarque e conexão.",
         "greeting": "Olá, meu nome é",
         "title": "Antony Araújo.",
         "subtitle": "Desenvolvo sistemas web para mapas, mobilidade e dados.",
@@ -23,21 +26,25 @@
         "ifba": "Técnico em Informática"
     },
     "experiences": {
+        "decision": "Decisão técnica",
         "title": "Experiência Profissional",
         "items": [
             {
                 "position": "Engenheiro de Software (Full Stack)",
                 "date": "Maio 2025 - Out 2026",
+                "decision": "Propus migrar a arquitetura do ACS de um monólito para microsserviços.",
                 "description": "Desenvolvi e mantive um sistema de autoconfiguração (ACS), criando tanto as APIs de backend para gerenciamento de dispositivos quanto as interfaces de frontend com React, para otimizar a experiência do usuário."
             },
             {
                 "position": "Engenheiro de Software",
                 "date": "Mar 2022 - Dez 2024",
+                "decision": "Usei mapas interativos e painéis para facilitar a consulta a dados geoespaciais.",
                 "description": "Atuei no desenvolvimento de soluções completas para projetos governamentais e produtos internos, criando APIs para processamento de dados e construindo interfaces com mapas interativos e dashboards."
             },
             {
                 "position": "Estágio em Segurança de TI",
                 "date": "Set 2021 - Fev 2022",
+                "decision": "Trabalhei com permissões no diretório LDAP e regras do firewall FortiNet para controlar o acesso aos sistemas internos.",
                 "description": "As an IT Security Intern, I contributed to securing critical corporate systems by focusing on network infrastructure and access control. I managed user permissions through LDAP directory services and assisted in FortiNet firewall administration."
             }
         ]
