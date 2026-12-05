@@ -1,8 +1,5 @@
 {
     "hero": {
-        "exploreRoute": "Explorar trajeto",
-        "hideRoute": "Ocultar trajeto",
-        "routeDecision": "Trajeto ilustrativo. No PegaBus, o cálculo considera o sentido de cada linha para encontrar opções de embarque e conexão.",
         "greeting": "Olá, meu nome é",
         "title": "Antony Araújo.",
         "subtitle": "Desenvolvo sistemas web para mapas, mobilidade e dados.",

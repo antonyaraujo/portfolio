@@ -1,8 +1,5 @@
 {
     "hero": {
-        "exploreRoute": "Explore route",
-        "hideRoute": "Hide route",
-        "routeDecision": "Illustrative route. PegaBus considers each bus line’s direction of travel when finding boarding and transfer options.",
         "greeting": "Hi, my name is",
         "title": "Antony Araújo.",
         "subtitle": "I build web systems for maps, mobility, and data.",

@@ -84,7 +84,7 @@ export function Projects() {
     const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
     const dialogRef = useRef<HTMLDialogElement>(null);
     const projects = t('projects.items', { returnObjects: true }) as Project[];
-    const editorialProjects = ["pegabus", "plataformaecope"].flatMap((id) => {
+    const editorialProjects = ["pegabus"].flatMap((id) => {
         const index = projects.findIndex((project) => project.id === id);
         return index < 0 ? [] : [{ project: projects[index], index }];
     });
@@ -122,10 +122,8 @@ export function Projects() {
                      {t('projects.title')}
                 </motion.h2>
                 {editorialProjects.map(({ project, index }) => (
-                    <motion.article id={"project-" + project.id} key={project.id} variants={itemVariants} className={project.id === "pegabus"
-                        ? "mb-10 grid items-center gap-6 border-y border-[#252c3a] py-6 md:grid-cols-[2fr_1fr] md:gap-9"
-                        : "mb-10 grid items-center gap-6 border-b border-[#252c3a] pb-8 md:grid-cols-[1fr_2fr] md:gap-9"}>
-                        <img src={project.image} alt="" loading="lazy" className={project.id === "pegabus" ? "w-full rounded-lg" : "w-full rounded-lg md:order-2"} />
+                    <motion.article id={"project-" + project.id} key={project.id} variants={itemVariants} className="mb-10 grid items-center gap-6 border-y border-[#252c3a] py-6 md:grid-cols-[2fr_1fr] md:gap-9">
+                        <img src={project.image} alt="" loading="lazy" className="w-full rounded-lg" />
                         <div>
                             <h3 className="text-4xl font-bold tracking-tight sm:text-5xl">{project.title}</h3>
                             <p className="mt-3 max-w-sm leading-relaxed text-text/75">{project.description}</p>
