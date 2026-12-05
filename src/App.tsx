@@ -26,6 +26,9 @@ export default function App() {
         <Contact />
         <footer className="editorial-shell flex flex-wrap items-center justify-between gap-4 border-t border-[#252c3a] py-6 text-sm text-text/75">
           <a href="#top" className="hover:text-primary">antony.dev</a>
+          <a href="https://www.openstreetmap.org/copyright" className="text-xs text-text/65 hover:text-primary">
+            © OpenStreetMap contributors
+          </a>
           <SocialLinks />
         </footer>
       </main>
