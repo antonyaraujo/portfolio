@@ -7,15 +7,15 @@ export function Hero() {
     return (
         <section id="top" className="hero" aria-labelledby="hero-title">
             <div className="hero-copy editorial-shell">
-                <p className="hero-role">{t('hero.subtitle')}</p>
                 <h1 id="hero-title">{t('hero.title')}</h1>
+                <p className="hero-role">{t('hero.subtitle')}</p>
                 <p className="hero-description">{t('hero.description')}</p>
                 <div className="hero-actions">
                     <a className="editorial-button" href="#projects">
-                        {t('navbar.projects')} <ArrowDown size={17} aria-hidden="true" />
+                        {t('hero.viewProjects')} <ArrowDown size={17} aria-hidden="true" />
                     </a>
                     <a className="editorial-link" href="#contact">
-                        {t('hero.button')} <ArrowUpRight size={17} aria-hidden="true" />
+                        {t('navbar.contact')} <ArrowUpRight size={17} aria-hidden="true" />
                     </a>
                 </div>
             </div>

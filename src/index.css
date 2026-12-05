@@ -187,39 +187,35 @@
 
 
 .hero {
-    position: relative;
-    isolation: isolate;
-    background:
-        radial-gradient(ellipse at 88% 76%, #183f9e70, transparent 53%),
-        radial-gradient(ellipse at 100% 45%, #0e204d, transparent 61%);
+    background: radial-gradient(ellipse 36rem 19rem at 100% 98%, #10265a9e, transparent 75%);
 }
 
 .hero-copy {
-    padding-top: clamp(8rem, 13vw, 12rem);
-    padding-bottom: clamp(4rem, 9vw, 8rem);
-}
-
-.hero-role {
-    margin-bottom: 1.25rem;
-    color: #86adff;
-    font-size: .82rem;
-    font-weight: 650;
-    letter-spacing: .09em;
-    text-transform: uppercase;
+    padding-top: clamp(6.75rem, 10vw, 9rem);
+    padding-bottom: clamp(2.75rem, 6vw, 5rem);
 }
 
 .hero h1 {
-    font-size: clamp(3.15rem, 10vw, 9rem);
+    font-size: clamp(3rem, 9vw, 8.5rem);
     font-weight: 700;
-    letter-spacing: -.085em;
-    line-height: .89;
+    letter-spacing: -.08em;
+    line-height: .95;
     text-wrap: balance;
-    max-width: 12ch;
+}
+
+.hero-role {
+    max-width: 35ch;
+    margin-top: clamp(.8rem, 2vw, 1.4rem);
+    color: #d7e3ff;
+    font-size: clamp(1.15rem, 2.55vw, 2.15rem);
+    font-weight: 600;
+    letter-spacing: -.035em;
+    line-height: 1.2;
 }
 
 .hero-description {
     max-width: 52ch;
-    margin-top: 2rem;
+    margin-top: 1rem;
     color: #aeb9cd;
     line-height: 1.65;
 }
@@ -229,7 +225,7 @@
     flex-wrap: wrap;
     align-items: center;
     gap: .9rem 1.5rem;
-    margin-top: 2rem;
+    margin-top: 1.5rem;
 }
 
 .editorial-button, .editorial-link {

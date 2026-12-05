@@ -3,8 +3,8 @@
         "greeting": "Hi, my name is",
         "title": "Antony Araújo.",
         "subtitle": "I build web systems for maps, mobility, and data.",
-        "description": "I’m a software engineer building interfaces, APIs, and end-to-end systems. My work ranges from interactive maps to tools for exploring and visualizing data.",
-        "button": "Let’s build something together"
+        "description": "I’m a software engineer building interactive interfaces and APIs for exploring and visualizing data.",
+        "viewProjects": "View projects"
     },
     "navbar":{
         "navigation": "Main navigation",

@@ -3,8 +3,8 @@
         "greeting": "Olá, meu nome é",
         "title": "Antony Araújo.",
         "subtitle": "Desenvolvo sistemas web para mapas, mobilidade e dados.",
-        "description": "Sou engenheiro de software e construo interfaces, APIs e sistemas de ponta a ponta. Meu trabalho vai de mapas interativos a ferramentas de consulta e visualização de dados.",
-        "button": "Vamos criar algo juntos"
+        "description": "Sou engenheiro de software e desenvolvo interfaces interativas e APIs para consultar e visualizar dados.",
+        "viewProjects": "Ver projetos"
     },
     "navbar":{
         "navigation": "Navegação principal",
