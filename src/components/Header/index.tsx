@@ -88,47 +88,46 @@ export function Header() {
         initial={{ y: -100, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.5, delay: 0.2 }}
-        className="fixed top-0 left-0 right-0 z-30 bg-background/80 backdrop-blur-md shadow-md"
+        className="fixed top-0 left-0 right-0 z-30 border-b border-[#252c3a] bg-background/95"
       >
-        <div className="container mx-auto px-6 md:px-10 py-4 flex justify-between items-center">
+        <div className="editorial-shell py-4 flex justify-between items-center">
           <motion.p
-            whileHover={{ scale: 1.1, textShadow: '0 0 10px #00ff95' }}
-            className="text-2xl font-bold leading-relaxed font-retro text-primary animate-flicker cursor-pointer"
+            whileHover={{ scale: 1.1, textShadow: '0 0 10px #86adff' }}
+            className="text-lg font-bold tracking-tight text-text cursor-pointer"
           >
             antony.dev
           </motion.p>
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center space-x-6">
-            <nav className="flex items-center space-x-6 text-sm font-mono text-text/90">
+            <nav className="flex items-center space-x-6 text-sm text-text/90">
               <motion.a
-                whileHover={{ color: '#00ff95' }}
+                whileHover={{ color: '#86adff' }}
                 href="#experience"
                 className="transition-colors duration-300"
               >
-                <span className="text-primary">01.</span>{' '}
                 {t('navbar.experience')}
               </motion.a>
               <motion.a
-                whileHover={{ color: '#00ff95' }}
+                whileHover={{ color: '#86adff' }}
                 href="#projects"
                 className="transition-colors duration-300"
               >
-                <span className="text-primary">02.</span> {t('navbar.projects')}
+                {t('navbar.projects')}
               </motion.a>
               <motion.a
-                whileHover={{ color: '#00ff95' }}
+                whileHover={{ color: '#86adff' }}
                 href="#skills"
                 className="transition-colors duration-300"
               >
-                <span className="text-primary">03.</span> {t('navbar.skills')}
+                {t('navbar.skills')}
               </motion.a>
               <motion.a
-                whileHover={{ color: '#00ff95' }}
+                whileHover={{ color: '#86adff' }}
                 href="#contact"
                 className="transition-colors duration-300"
               >
-                <span className="text-primary">04.</span> {t('navbar.contact')}
+                {t('navbar.contact')}
               </motion.a>
             </nav>
             <div className="flex items-center space-x-4">
@@ -138,17 +137,17 @@ export function Header() {
                 rel="noopener noreferrer"
                 whileHover={{
                   scale: 1.05,
-                  backgroundColor: 'rgba(0, 255, 149, 0.1)',
-                  boxShadow: '0 0 15px rgba(0, 255, 149, 0.3)',
+                  backgroundColor: 'rgba(134, 173, 255, 0.1)',
+                  boxShadow: '0 0 15px rgba(134, 173, 255, 0.3)',
                 }}
                 whileTap={{ scale: 0.95 }}
-                className="text-sm text-primary border border-primary px-4 py-2 font-mono font-bold"
+                className="text-sm text-primary border border-primary px-4 py-2 font-bold"
               >
                 Resumo
               </motion.a>
               <div className="flex space-x-1 text-sm font-mono">
                 <motion.button
-                  whileHover={{ color: '#00ff95' }}
+                  whileHover={{ color: '#86adff' }}
                   whileTap={{ scale: 0.9 }}
                   onClick={() => handleChangeLang('en')}
                   className={`p-1 ${i18n.language === 'en' ? 'text-primary' : 'text-text/60'}`}
@@ -157,7 +156,7 @@ export function Header() {
                 </motion.button>
                 <span className="text-text/40">/</span>
                 <motion.button
-                  whileHover={{ color: '#00ff95' }}
+                  whileHover={{ color: '#86adff' }}
                   whileTap={{ scale: 0.9 }}
                   onClick={() => handleChangeLang('pt')}
                   className={`p-1 ${i18n.language === 'pt' ? 'text-primary' : 'text-text/60'}`}
@@ -219,39 +218,38 @@ export function Header() {
             exit="exit"
             className="fixed inset-0 z-20 bg-background/95 backdrop-blur-lg flex flex-col items-center justify-center"
           >
-            <nav className="flex flex-col items-center space-y-8 text-xl font-mono text-text/90">
+            <nav className="flex flex-col items-center space-y-8 text-xl text-text/90">
               <motion.a
                 onClick={() => setIsMenuOpen(false)}
-                whileHover={{ color: '#00ff95' }}
+                whileHover={{ color: '#86adff' }}
                 href="#experience"
                 className="transition-colors duration-300"
               >
-                <span className="text-primary">01.</span>{' '}
                 {t('navbar.experience')}
               </motion.a>
               <motion.a
                 onClick={() => setIsMenuOpen(false)}
-                whileHover={{ color: '#00ff95' }}
+                whileHover={{ color: '#86adff' }}
                 href="#projects"
                 className="transition-colors duration-300"
               >
-                <span className="text-primary">02.</span> {t('navbar.projects')}
+                {t('navbar.projects')}
               </motion.a>
               <motion.a
                 onClick={() => setIsMenuOpen(false)}
-                whileHover={{ color: '#00ff95' }}
+                whileHover={{ color: '#86adff' }}
                 href="#skills"
                 className="transition-colors duration-300"
               >
-                <span className="text-primary">03.</span> {t('navbar.skills')}
+                {t('navbar.skills')}
               </motion.a>
               <motion.a
                 onClick={() => setIsMenuOpen(false)}
-                whileHover={{ color: '#00ff95' }}
+                whileHover={{ color: '#86adff' }}
                 href="#contact"
                 className="transition-colors duration-300"
               >
-                <span className="text-primary">04.</span> {t('navbar.contact')}
+                {t('navbar.contact')}
               </motion.a>
             </nav>
 
@@ -260,7 +258,7 @@ export function Header() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setIsMenuOpen(false)}
-              className="mt-10 text-lg text-primary border border-primary px-10 py-3 font-mono font-bold"
+              className="mt-10 text-lg text-primary border border-primary px-10 py-3 font-bold"
             >
               Resumo
             </motion.a>
@@ -268,19 +266,19 @@ export function Header() {
             <div className="flex mt-10 space-x-6 text-primary">
               <motion.a
                 href="https://www.linkedin.com/in/antony-araujo/"
-                whileHover={{ scale: 1.1, color: '#00ff95' }}
+                whileHover={{ scale: 1.1, color: '#86adff' }}
               >
                 <LinkedInIcon />
               </motion.a>
               <motion.a
                 href="https://github.com/Antony-Araujo"
-                whileHover={{ scale: 1.1, color: '#00ff95' }}
+                whileHover={{ scale: 1.1, color: '#86adff' }}
               >
                 <GitHubIcon />
               </motion.a>
               <motion.a
                 href="https://bsky.app/profile/antonyaraujo.is-a.dev"
-                whileHover={{ scale: 1.1, color: '#00ff95' }}
+                whileHover={{ scale: 1.1, color: '#86adff' }}
               >
                 <BlueskyIcon />
               </motion.a>
@@ -288,7 +286,7 @@ export function Header() {
 
             <div className="absolute bottom-8 flex space-x-2 text-lg font-mono">
               <motion.button
-                whileHover={{ color: '#00ff95' }}
+                whileHover={{ color: '#86adff' }}
                 whileTap={{ scale: 0.9 }}
                 onClick={() => handleChangeLang('en')}
                 className={`p-1 ${i18n.language === 'en' ? 'text-primary' : 'text-text/60'}`}
@@ -297,7 +295,7 @@ export function Header() {
               </motion.button>
               <span className="text-text/40">/</span>
               <motion.button
-                whileHover={{ color: '#00ff95' }}
+                whileHover={{ color: '#86adff' }}
                 whileTap={{ scale: 0.9 }}
                 onClick={() => handleChangeLang('pt')}
                 className={`p-1 ${i18n.language === 'pt' ? 'text-primary' : 'text-text/60'}`}

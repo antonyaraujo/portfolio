@@ -15,13 +15,13 @@ type Project = {
 
 function ProjectArtwork({ project }: { project: Project }) {
     return (
-        <div className="project-card-inner relative aspect-video w-full rounded-lg shadow-lg" aria-hidden="true">
-            <div className="project-card-front absolute inset-0 flex items-center justify-center rounded-lg bg-primary p-6 text-center text-2xl font-bold text-white">
+        <div className="project-card-inner relative aspect-video w-full " aria-hidden="true">
+            <div className="project-card-front absolute inset-0 flex items-center justify-center bg-[#173888] p-6 text-center text-2xl font-bold text-white">
                 {project.icon ? (
                     <img src={project.icon} alt="" className="h-24 w-3/4 object-contain brightness-0 invert" />
                 ) : project.title}
             </div>
-            <div className="project-card-back absolute inset-0 overflow-hidden rounded-lg bg-background">
+            <div className="project-card-back absolute inset-0 overflow-hidden bg-light-background">
                 {project.image ? (
                     <img src={project.image} alt="" className="h-full w-full object-contain" />
                 ) : (
@@ -43,7 +43,7 @@ export function Projects() {
 
     const sectionVariants: Variants = {
         hidden: { opacity: 0 },
-        visible: { 
+        visible: {
             opacity: 1,
             transition: { staggerChildren: 0.2, delayChildren: 0.1 }
         },
@@ -55,19 +55,19 @@ export function Projects() {
     };
 
     return (
-        <section id="projects" className="p-4 py-20">
-            <motion.div 
+        <section id="projects" className="editorial-shell editorial-section">
+            <motion.div
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true, amount: 0.1 }}
                 variants={sectionVariants}
-                className="max-w-6xl mx-auto">
-                <motion.h2 
+               >
+                <motion.h2
                     variants={itemVariants}
-                    className="text-3xl font-bold text-center mb-16">
+                    className="editorial-heading">
                      {t('projects.title')}
                 </motion.h2>
-                <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="grid grid-cols-1 gap-x-4 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
                     {projects.map((project, index) => (
                         <motion.button
                             key={project.live || project.repo || project.title}
@@ -75,13 +75,17 @@ export function Projects() {
                             variants={itemVariants}
                             aria-label={project.title}
                             aria-haspopup="dialog"
-                            className="project-card block w-full rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+                            className="project-card block w-full text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
                             onClick={() => {
                                 setSelectedIndex(index);
                                 dialogRef.current?.showModal();
                             }}
                         >
                             <ProjectArtwork project={project} />
+                            <span className="mt-3 flex items-start justify-between gap-3 border-t border-[#252c3a] pt-3 text-sm font-semibold">
+                                {project.title}
+                                <ExternalLink size={15} className="shrink-0 text-primary" aria-hidden="true" />
+                            </span>
                         </motion.button>
                     ))}
                 </div>
@@ -95,7 +99,7 @@ export function Projects() {
                 onClick={(event) => {
                     if (event.target === event.currentTarget) event.currentTarget.close();
                 }}
-                className="m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto rounded-lg bg-background text-text shadow-2xl backdrop:bg-black/70 backdrop:backdrop-blur-sm"
+                className="m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto bg-light-background text-text shadow-2xl backdrop:bg-black/70 backdrop:backdrop-blur-sm"
             >
                 <div className="p-5 sm:p-6">
                     <div className="mb-4 flex items-start justify-between gap-4">
@@ -104,24 +108,24 @@ export function Projects() {
                             type="button"
                             aria-label={t('projects.close')}
                             onClick={() => dialogRef.current?.close()}
-                            className="shrink-0 rounded-md p-2 hover:bg-light-background"
+                            className="shrink-0 p-2 hover:bg-light-background"
                         >
                             <X size={24} aria-hidden="true" />
                         </button>
                     </div>
                     {selectedProject?.image && (
-                        <img src={selectedProject.image} alt="" className="max-h-[55dvh] w-full rounded-lg object-contain" />
+                        <img src={selectedProject.image} alt="" className="max-h-[55dvh] w-full object-contain" />
                     )}
-                    <p id="project-dialog-description" className="mt-4 text-xl">{selectedProject?.description}</p>
+                    <p id="project-dialog-description" className="mt-4 leading-relaxed text-text/80">{selectedProject?.description}</p>
                     <div className="mt-5 flex flex-wrap items-center gap-4">
                         {(selectedProject?.live || selectedProject?.repo) && (
-                            <a href={selectedProject.live || selectedProject.repo} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-lg font-bold text-background">
+                            <a href={selectedProject.live || selectedProject.repo} target="_blank" rel="noopener noreferrer" className="editorial-button">
                                 {t('projects.viewProject')}
                                 <ExternalLink size={18} aria-hidden="true" />
                             </a>
                         )}
                         {selectedProject?.live && selectedProject.repo && (
-                            <a href={selectedProject.repo} target="_blank" rel="noopener noreferrer" aria-label={t('projects.viewRepository')} className="rounded-md p-2 hover:bg-light-background">
+                            <a href={selectedProject.repo} target="_blank" rel="noopener noreferrer" aria-label={t('projects.viewRepository')} className="p-2 hover:bg-light-background">
                                 <Github size={24} aria-hidden="true" />
                             </a>
                         )}

@@ -6,7 +6,7 @@ export function Experience() {
 
     const sectionVariants = {
         hidden: { opacity: 0 },
-        visible: { 
+        visible: {
             opacity: 1,
             transition: { staggerChildren: 0.2, delayChildren: 0.1 }
         },
@@ -18,34 +18,34 @@ export function Experience() {
     };
 
     return (
-        <section id="experience" className="p-4 py-20">
-            <motion.div 
+        <section id="experience" className="editorial-shell editorial-section">
+            <motion.div
                 variants={sectionVariants}
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true, amount: 0.2 }}
-                className="max-w-4xl mx-auto">
-                <motion.h2 
+               >
+                <motion.h2
                     variants={itemVariants}
-                    className="text-4xl font-bold text-center mb-12">
-                    <span className="text-primary">//</span> {t('experiences.title')}
+                    className="editorial-heading">
+                    {t('experiences.title')}
                 </motion.h2>
-                <div className="space-y-8">
+                <div>
                     {(t('experiences.items', { returnObjects: true }) as any[]).map((item, index) => (
-                        <motion.div 
-                            key={index} 
+                        <motion.div
+                            key={index}
                             variants={itemVariants}
-                            whileHover={{ 
+                            whileHover={{
                                 scale: 1.03,
                                 boxShadow: '0 0 25px rgba(0, 255, 149, 0.2)',
                                 transition: { duration: 0.3 }
                             }}
-                            className="bg-light-background/50 backdrop-blur-md border border-primary/20 rounded-lg p-6 shadow-lg">
-                            <div className="flex flex-col md:flex-row justify-between md:items-center mb-2">
-                                <h3 className="text-xl font-bold text-primary">{item.position}</h3>
-                                <p className="text-sm text-text/50 font-mono">{item.date}</p>
+                            className="border-t border-[#252c3a] py-6">
+                            <div className="flex flex-col md:flex-row justify-between gap-2 mb-3">
+                                <h3 className="text-xl font-semibold text-text">{item.position}</h3>
+                                <p className="text-sm text-primary">{item.date}</p>
                             </div>
-                            <p className="text-text/80">{item.description}</p>
+                            <p className="max-w-3xl leading-relaxed text-text/75">{item.description}</p>
                         </motion.div>
                     ))}
                 </div>

@@ -6,7 +6,7 @@ export function Skills() {
 
     const sectionVariants: Variants = {
         hidden: { opacity: 0 },
-        visible: { 
+        visible: {
             opacity: 1,
             transition: { staggerChildren: 0.1, delayChildren: 0.1 }
         },
@@ -21,24 +21,24 @@ export function Skills() {
     const skills = Array.isArray(skillsData) ? skillsData : [];
 
     return (
-        <section id="skills" className="p-4 py-20">
-            <motion.div 
+        <section id="skills" className="editorial-shell editorial-section">
+            <motion.div
                 variants={sectionVariants}
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true, amount: 0.2 }}
-                className="max-w-4xl mx-auto text-center">
-                <motion.h2 
+               >
+                <motion.h2
                     variants={itemVariants}
-                    className="text-3xl font-bold mb-12">
+                    className="editorial-heading">
                     {t('stacks.title')}
                 </motion.h2>
-                <motion.div 
+                <motion.div
                     variants={sectionVariants}
-                    className="flex flex-wrap justify-center gap-4">
+                    className="flex flex-wrap gap-2">
                     {skills.map((item: { stack: string }, index: number) => (
-                        <motion.div 
-                            key={index} 
+                        <motion.div
+                            key={index}
                             variants={itemVariants}
                             whileHover={{
                                 scale: 1.1,
@@ -47,7 +47,7 @@ export function Skills() {
                                 boxShadow: "0 0 15px rgba(0, 255, 149, 0.2)",
                                 transition: { duration: 0.3 }
                             }}
-                            className="bg-light-background/50 backdrop-blur-md border border-primary/20 rounded-md px-5 py-2 text-lg font-mono text-text/80">
+                            className="border border-[#303a50] px-4 py-2 text-sm text-text">
                             {item.stack}
                         </motion.div>
                     ))}

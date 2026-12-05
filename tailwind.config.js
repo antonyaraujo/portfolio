@@ -4,15 +4,15 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#00ff95',
-        secondary: '#ff00c1',
-        background: '#0d0221',
-        'light-background': '#1a0a3d',
-        text: '#00ff95',
-        accent: '#ff00c1',
+        primary: '#86adff',
+        secondary: '#3268ef',
+        background: '#08090c',
+        'light-background': '#111927',
+        text: '#f3f5fa',
+        accent: '#3268ef',
       },
       fontFamily: {
-        sans: ['"VT323"', 'monospace'],
+        sans: ['Inter', 'Helvetica Neue', 'Arial', 'sans-serif'],
       },
       keyframes: {
         flicker: {
