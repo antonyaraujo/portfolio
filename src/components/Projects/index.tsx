@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { motion, Variants } from "framer-motion";
-import { Github, ExternalLink, Sparkles, X } from 'lucide-react';
+import { ArrowUpRight, Github, ExternalLink, Sparkles, X } from 'lucide-react';
 import { FaJava } from "react-icons/fa";
 import { SiVuedotjs, SiVite, SiReact, SiNextdotjs, SiTurso, SiMapbox, SiContentful, SiLaravel, SiMysql } from "react-icons/si";
 import "./projects.css";
@@ -34,6 +34,8 @@ type Project = {
     id: keyof typeof projectTechnologies;
     title: string;
     description: string;
+    problem: string;
+    contribution?: string;
     icon?: string;
     image?: string;
     live?: string;
@@ -61,11 +63,34 @@ function ProjectArtwork({ project }: { project: Project }) {
     );
 }
 
+function ProjectTechnologies({ project, label }: { project: Project; label: string }) {
+    return (
+        <ul className="mt-3 flex flex-wrap items-center gap-2" aria-label={label}>
+            {projectTechnologies[project.id].map((technology) => {
+                const Icon = technologyIcons[technology];
+                return (
+                    <li key={technology} title={technology} className="grid h-9 w-9 place-items-center rounded-md border border-[#303a50] text-primary">
+                        <Icon size={18} aria-hidden="true" />
+                        <span className="sr-only">{technology}</span>
+                    </li>
+                );
+            })}
+        </ul>
+    );
+}
+
 export function Projects() {
     const { t } = useTranslation();
     const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
     const dialogRef = useRef<HTMLDialogElement>(null);
     const projects = t('projects.items', { returnObjects: true }) as Project[];
+    const featuredIndex = projects.findIndex((project) => project.id === "pegabus");
+    const featuredProject = projects[featuredIndex];
+    const openProject = (index: number) => {
+        setSelectedIndex(index);
+        dialogRef.current?.showModal();
+    };
+
     const selectedProject = selectedIndex === null ? null : projects[selectedIndex];
 
     const sectionVariants: Variants = {
@@ -94,32 +119,32 @@ export function Projects() {
                     className="editorial-heading">
                      {t('projects.title')}
                 </motion.h2>
+                {featuredProject && (
+                    <motion.article variants={itemVariants} className="mb-10 grid items-center gap-6 border-y border-[#252c3a] py-6 md:grid-cols-[2fr_1fr] md:gap-9">
+                        <img src={featuredProject.image} alt="" width={1280} height={720} loading="lazy" className="w-full rounded-lg" />
+                        <div>
+                            <h3 className="text-4xl font-bold tracking-tight sm:text-5xl">{featuredProject.title}</h3>
+                            <p className="mt-3 max-w-sm leading-relaxed text-text/75">{featuredProject.description}</p>
+                            <ProjectTechnologies project={featuredProject} label={t("projects.technologies")} />
+                            <button type="button" className="editorial-button mt-5" aria-haspopup="dialog" onClick={() => openProject(featuredIndex)}>
+                                {t("projects.viewDetails")} <ArrowUpRight size={17} aria-hidden="true" />
+                            </button>
+                        </div>
+                    </motion.article>
+                )}
                 <div className="grid grid-cols-1 gap-x-4 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
-                    {projects.map((project, index) => (
+                    {projects.map((project, index) => project.id !== "pegabus" && (
                         <motion.div key={project.id} variants={itemVariants}>
                             <button
                                 type="button"
                                 aria-label={project.title}
                                 aria-haspopup="dialog"
                                 className="project-card block w-full rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
-                                onClick={() => {
-                                    setSelectedIndex(index);
-                                    dialogRef.current?.showModal();
-                                }}
+                                onClick={() => openProject(index)}
                             >
                                 <ProjectArtwork project={project} />
                             </button>
-                            <ul className="mt-3 flex flex-wrap items-center gap-2" aria-label={t("projects.technologies")}>
-                                {projectTechnologies[project.id].map((technology) => {
-                                    const Icon = technologyIcons[technology];
-                                    return (
-                                        <li key={technology} title={technology} className="grid h-9 w-9 place-items-center rounded-md border border-[#303a50] text-primary">
-                                            <Icon size={18} aria-hidden="true" />
-                                            <span className="sr-only">{technology}</span>
-                                        </li>
-                                    );
-                                })}
-                            </ul>
+                            <ProjectTechnologies project={project} label={t("projects.technologies")} />
                         </motion.div>
                     ))}
                 </div>
@@ -151,6 +176,20 @@ export function Projects() {
                         <img src={selectedProject.image} alt="" className="max-h-[55dvh] w-full object-contain" />
                     )}
                     <p id="project-dialog-description" className="mt-4 leading-relaxed text-text/80">{selectedProject?.description}</p>
+                    {selectedProject && (
+                        <dl className="mt-6 grid gap-4 border-t border-[#303a50] pt-5 sm:grid-cols-2">
+                            <div>
+                                <dt className="font-semibold text-primary">{t("projects.problem")}</dt>
+                                <dd className="mt-1 leading-relaxed text-text/80">{selectedProject.problem}</dd>
+                            </div>
+                            {selectedProject.contribution && (
+                                <div>
+                                    <dt className="font-semibold text-primary">{t("projects.contribution")}</dt>
+                                    <dd className="mt-1 leading-relaxed text-text/80">{selectedProject.contribution}</dd>
+                                </div>
+                            )}
+                        </dl>
+                    )}
                     <div className="mt-5 flex flex-wrap items-center gap-4">
                         {(selectedProject?.live || selectedProject?.repo) && (
                             <a href={selectedProject.live || selectedProject.repo} target="_blank" rel="noopener noreferrer" className="editorial-button">

@@ -2,8 +2,8 @@
     "hero": {
         "greeting": "Olá, meu nome é",
         "title": "Antony Araújo.",
-        "subtitle": "Eu desenvolvo soluções para a web.",
-        "description": "Como Engenheiro de Software, eu crio soluções digitais de ponta a ponta. Minha expertise vai do desenvolvimento de interfaces com React e Next.js até a construção de APIs robustas e sistemas de backend com Node.js, Java e PHP.",
+        "subtitle": "Desenvolvo sistemas web para mapas, mobilidade e dados.",
+        "description": "Sou engenheiro de software e construo interfaces, APIs e sistemas de ponta a ponta. Meu trabalho vai de mapas interativos a ferramentas de consulta e visualização de dados.",
         "button": "Vamos criar algo juntos"
     },
     "navbar":{
@@ -43,6 +43,9 @@
         ]
     },
     "projects": {
+        "viewDetails": "Ver detalhes do projeto",
+        "problem": "Problema",
+        "contribution": "Minha contribuição",
         "technologies": "Tecnologias utilizadas",
         "title": "Projetos Selecionados",
         "tag": "Projeto em Destaque",
@@ -52,6 +55,8 @@
         "items": [
             {
                 "id": "pokedexgo",
+                "problem": "Facilitar a consulta ao catálogo de Pokémon no celular, reunindo filtros, estatísticas e evoluções.",
+                "contribution": "Integrei a PokéAPI ao catálogo e trabalhei nas telas de movimentos e evoluções.",
                 "title": "PokedexGo",
                 "description": "Pokédex interativa com busca por nome ou número, filtros por tipo e geração e detalhes sobre estatísticas e evoluções.",
                 "image": "/projects/pokedexgo.png",
@@ -60,6 +65,8 @@
             },
             {
                 "id": "observatorio",
+                "problem": "Reunir informações de mobilidade urbana de Feira de Santana em um portal acessível ao público.",
+                "contribution": "Atualizei a navegação do portal e contribuí para a experiência de consulta de rotas.",
                 "title": "Observatório de Mobilidade FSA",
                 "description": "Portal dedicado à mobilidade urbana em Feira de Santana.",
                 "icon": "/icons/obmob.png",
@@ -68,6 +75,8 @@
             },
             {
                 "id": "pegabus",
+                "problem": "Ajudar quem usa ônibus em Feira de Santana a escolher um trajeto entre a origem e o destino e entender onde embarcar e fazer conexões.",
+                "contribution": "Trabalhei no cálculo de trajetos por sentido da linha, na precisão da localização no mapa e na recuperação do mapa quando o estilo falha.",
                 "title": "PegaBus",
                 "description": "Consulta de rotas de ônibus em Feira de Santana, no Observatório de Mobilidade FSA.",
                 "image": "/projects/pegabus.png",
@@ -76,6 +85,8 @@
             },
             {
                 "id": "plataformaecope",
+                "problem": "Facilitar a consulta a mapas e dados do Zoneamento Ecológico-Econômico de Pernambuco.",
+                "contribution": "Contribuí para o desenvolvimento do front-end na Geodatin, trabalhando com interfaces para dados geoespaciais.",
                 "title": "Plataforma Ecológico-Econômica de PE",
                 "description": "Interface web para a plataforma de Zoneamento Ecológico-Econômico de Pernambuco, com mapas interativos e dados geoespaciais.",
                 "image": "/projects/cabure.png",
@@ -85,6 +96,8 @@
             },
             {
                 "id": "ppbio",
+                "problem": "Reunir notícias, publicações e dados sobre iniciativas de bioeconomia na Amazônia.",
+                "contribution": "Contribuí para o desenvolvimento do front-end do portal na Geodatin.",
                 "title": "Programa Prioritário de Bioeconomia",
                 "description": "Portal informativo para o PPBio, apresentando notícias, publicações e dados sobre a bioeconomia na Amazônia.",
                 "image": "/projects/ppbio.png",
@@ -94,6 +107,7 @@
             },
             {
                 "id": "willfall",
+                "problem": "Permitir testar a conectividade e analisar falhas em topologias de rede simuladas.",
                 "title": "WillFall.NET - Simulador de Redes",
                 "description": "Ferramenta de simulação de topologias de rede desenvolvida em Java, permitindo a análise de conectividade e falhas.",
                 "image": "https://raw.githubusercontent.com/antonyaraujo/WillFall.NET/refs/heads/master/img06.png",
@@ -102,6 +116,8 @@
             },
             {
                 "id": "buson",
+                "problem": "Centralizar a operação de companhias rodoviárias, da venda de passagens à gestão do negócio.",
+                "contribution": "Liderei decisões de arquitetura e desenvolvi painéis, interfaces e serviços de backend.",
                 "title": "BusOn",
                 "description": "Uma plataforma completa que permite a compra e venda de passagens e gerenciamento de negócio para companhias rodoviárias.",
                 "image": "/projects/buson-image.png",

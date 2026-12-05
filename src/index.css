@@ -258,9 +258,20 @@
     mask-image: linear-gradient(to bottom, transparent, black 22%, black 75%, transparent);
 }
 
-.editorial-texture-wave {
-    object-position: center 67%;
-    opacity: .75;
+.editorial-texture-map {
+    position: relative;
+    background: linear-gradient(90deg, #08090c, #0d1b3b 50%, #08090c);
+}
+
+.editorial-texture-map::before {
+    position: absolute;
+    inset: 0;
+    width: min(100%, 42rem);
+    margin-inline: auto;
+    background: linear-gradient(#162b5670, #162b5670), url("/projects/pegabus.png") 12.6% 43% / 430% auto no-repeat;
+    filter: saturate(.55);
+    mask-image: linear-gradient(90deg, transparent, black 18%, black 82%, transparent);
+    content: "";
 }
 
 .editorial-texture-arcs {

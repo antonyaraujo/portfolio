@@ -17,7 +17,7 @@ export default function App() {
       <main className="relative z-10">
         <Hero />
         <Projects />
-        <img className="editorial-texture editorial-texture-wave" src="/portfolio-blue-wave.png" alt="" width={1920} height={1080} loading="lazy" decoding="async" />
+        <div className="editorial-texture editorial-texture-map" aria-hidden="true" />
         <Experience />
         <Education />
         <Skills />

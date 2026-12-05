@@ -2,8 +2,8 @@
     "hero": {
         "greeting": "Hi, my name is",
         "title": "Antony Araújo.",
-        "subtitle": "I develop solutions for the web.",
-        "description": "As a Software Engineer, I create end-to-end digital solutions. My expertise ranges from developing user interfaces with React and Next.js to building robust APIs and backend systems with Node.js, Java, and PHP.",
+        "subtitle": "I build web systems for maps, mobility, and data.",
+        "description": "I’m a software engineer building interfaces, APIs, and end-to-end systems. My work ranges from interactive maps to tools for exploring and visualizing data.",
         "button": "Let’s build something together"
     },
     "navbar":{
@@ -43,6 +43,9 @@
         ]
     },
     "projects": {
+        "viewDetails": "View project details",
+        "problem": "Problem",
+        "contribution": "My contribution",
         "technologies": "Technologies used",
         "title": "Projects",
         "tag": "Featured Project",
@@ -52,6 +55,8 @@
         "items": [
             {
                 "id": "pokedexgo",
+                "problem": "Make the Pokémon catalog easy to browse on mobile, with filters, stats, and evolutions in one place.",
+                "contribution": "I integrated PokéAPI into the catalog and worked on the move and evolution views.",
                 "title": "PokedexGo",
                 "description": "An interactive Pokédex with search by name or number, filters by type and generation, and details on stats and evolutions.",
                 "image": "/projects/pokedexgo.png",
@@ -60,6 +65,8 @@
             },
             {
                 "id": "observatorio",
+                "problem": "Give the public one place to find urban mobility information for Feira de Santana.",
+                "contribution": "I updated the portal navigation and contributed to the route lookup experience.",
                 "title": "Observatório de Mobilidade FSA",
                 "description": "A portal dedicated to urban mobility in Feira de Santana.",
                 "icon": "/icons/obmob.png",
@@ -68,6 +75,8 @@
             },
             {
                 "id": "pegabus",
+                "problem": "Help bus riders in Feira de Santana plan a trip between two points and find where to board and transfer.",
+                "contribution": "I worked on routing by direction of travel, improved map location accuracy, and fixed fallback behavior when the map style fails to load.",
                 "title": "PegaBus",
                 "description": "A tool for looking up bus routes in Feira de Santana, part of the FSA Mobility Observatory.",
                 "image": "/projects/pegabus.png",
@@ -76,6 +85,8 @@
             },
             {
                 "id": "plataformaecope",
+                "problem": "Make maps and data from Pernambuco’s Ecological-Economic Zoning program easier to explore.",
+                "contribution": "I contributed to frontend development at Geodatin, working on interfaces for geospatial data.",
                 "title": "Ecological-Economic Platform of PE",
                 "image": "/projects/cabure.png",
                 "icon": "/icons/plataformaecope.png",
@@ -84,6 +95,8 @@
             },
             {
                 "id": "ppbio",
+                "problem": "Bring together news, publications, and data on bioeconomy initiatives in the Amazon.",
+                "contribution": "I contributed to the portal’s frontend development at Geodatin.",
                 "title": "Priority Program for Bioeconomy - PPBio",
                 "image": "/projects/ppbio.png",
                 "icon": "/icons/ppbio.svg",
@@ -92,6 +105,7 @@
             },
             {
                 "id": "willfall",
+                "problem": "Make it possible to test connectivity and analyze failures in simulated network topologies.",
                 "title": "WillFall.NET - Network Simulator (Java)",
                 "image": "https://raw.githubusercontent.com/antonyaraujo/WillFall.NET/refs/heads/master/img06.png",
                 "repo": "https://github.com/antonyaraujo/WillFall.NET",
@@ -99,6 +113,8 @@
             },
             {
                 "id": "buson",
+                "problem": "Give bus companies one place to manage ticket sales and operations.",
+                "contribution": "I led architecture decisions and developed dashboards, interfaces, and backend services.",
                 "title": "BusOn",
                 "description": "A complete platform that enables the purchase and sale of tickets and business management for bus companies.",
                 "image": "/projects/buson-image.png",
