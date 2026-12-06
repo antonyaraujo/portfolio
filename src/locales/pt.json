@@ -4,7 +4,7 @@
         "greeting": "Olá, meu nome é",
         "title": "Antony Araújo.",
         "subtitle": "Desenvolvo aplicações web de ponta a ponta.",
-        "description": "Sou engenheiro de software full-stack. Desenvolvo interfaces, APIs e integrações, com experiência em projetos que vão de mapas interativos a ferramentas de gestão.",
+        "description": "Sou engenheiro de software full-stack e gosto de programar para resolver problemas reais. Já desenvolvi soluções que vão de mapas interativos a ferramentas para provedores de internet gerenciarem seus dispositivos de rede.",
         "viewProjects": "Ver projetos"
     },
     "navbar":{
@@ -20,30 +20,32 @@
         "contact": "Contato"
     },
     "education": {
-        "uefs": "Bacharelado em Engenharia de Computação",
-        "ifba": "Técnico em Informática"
+        "uefs": "Bacharelado em Engenharia de Computação · Em conclusão",
+        "ifba": "Técnico em Informática · Concluído aos 18 anos",
+        "researchTitle": "Pesquisa acadêmica",
+        "researchDescription": "Na iniciação científica, pesquisei colonialismo de dados. No meu trabalho de conclusão de curso, apliquei aprendizado de máquina à predição de deslizamentos de encostas com árvore de decisão, Random Forest, redes neurais e LightGBM."
     },
     "experiences": {
         "decision": "Decisão técnica",
         "title": "Experiência Profissional",
         "items": [
             {
-                "position": "Engenheiro de Software (Full Stack)",
+                "position": "Engenheiro de Software Full Stack · Softplus",
                 "date": "Maio 2025 - Out 2026",
-                "decision": "Propus migrar a arquitetura do ACS de um monólito para microsserviços.",
-                "description": "Desenvolvi e mantive um sistema de autoconfiguração (ACS), criando tanto as APIs de backend para gerenciamento de dispositivos quanto as interfaces de frontend com React, para otimizar a experiência do usuário."
+                "decision": "Participei da definição da arquitetura e da estrutura das APIs e propus migrar o ACS de um monólito para microsserviços.",
+                "description": "Desenvolvi APIs e interfaces em React para um servidor de autoconfiguração (ACS) que usa os padrões TR-069 e TR-181 para ajudar provedores de internet a gerenciar dispositivos de rede. Também implementei integrações com MCP e recursos de IA."
             },
             {
-                "position": "Engenheiro de Software",
+                "position": "Engenheiro de Software · Geodatin",
                 "date": "Mar 2022 - Dez 2024",
                 "decision": "Usei mapas interativos e painéis para facilitar a consulta a dados geoespaciais.",
-                "description": "Atuei no desenvolvimento de soluções completas para projetos governamentais e produtos internos, criando APIs para processamento de dados e construindo interfaces com mapas interativos e dashboards."
+                "description": "Desenvolvi painéis, mapas e relatórios analíticos para projetos institucionais e governamentais. Trabalhei com dados climáticos, ambientais e de plataformas bioecológicas e criei APIs para processar esses dados."
             },
             {
-                "position": "Estágio em Segurança de TI",
+                "position": "Estágio em Segurança da Informação · Grupo Meddi",
                 "date": "Set 2021 - Fev 2022",
                 "decision": "Trabalhei com permissões no diretório LDAP e regras do firewall FortiNet para controlar o acesso aos sistemas internos.",
-                "description": "As an IT Security Intern, I contributed to securing critical corporate systems by focusing on network infrastructure and access control. I managed user permissions through LDAP directory services and assisted in FortiNet firewall administration."
+                "description": "Trabalhei com infraestrutura de redes e controle de acesso. A prática com firewall, LDAP e Active Directory aprofundou meu entendimento de redes e protocolos de segurança."
             }
         ]
     },
@@ -114,8 +116,8 @@
             {
                 "id": "willfall",
                 "problem": "Permitir testar a conectividade e analisar falhas em topologias de rede simuladas.",
-                "title": "WillFall.NET - Simulador de Redes",
-                "description": "Ferramenta de simulação de topologias de rede desenvolvida em Java, permitindo a análise de conectividade e falhas.",
+                "title": "WillFall.Net",
+                "description": "Simulador de Redes - Java",
                 "image": "https://raw.githubusercontent.com/antonyaraujo/WillFall.NET/refs/heads/master/img06.png",
                 "live": "",
                 "repo": "https://github.com/antonyaraujo/WillFall.NET"
@@ -135,6 +137,7 @@
     },
     "stacks": {
         "title": "Tecnologias",
+        "foundation": "Minha base técnica reúne lógica de programação, bancos de dados, redes, segurança e criptografia. Também estudei concorrência, sinais e sistemas, arquitetura de computadores e de sistemas, padrões de projeto, engenharia de software, TDD e testes unitários.",
         "items": [
             { "stack": "React.js" },
             { "stack": "Next.js" },
@@ -152,6 +155,10 @@
             { "stack": "Jest" },
             { "stack": "Cypress" }
         ]
+    },
+    "interests": {
+        "title": "Além da programação",
+        "description": "Gosto de conhecer pessoas e do que a gente cria e compartilha por meio da literatura, do cinema, das séries e da música. Sou fã de Jogos Vorazes e gosto de distopias e ficção científica. No tempo livre, também adoro cozinhar e tocar violão."
     },
     "contact": {
         "title": "Vamos nos Conectar",

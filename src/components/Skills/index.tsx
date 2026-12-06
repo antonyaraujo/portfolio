@@ -33,6 +33,9 @@ export function Skills() {
                     className="editorial-heading">
                     {t('stacks.title')}
                 </motion.h2>
+                <motion.p variants={itemVariants} className="mb-6 max-w-3xl leading-relaxed text-text/75">
+                    {t('stacks.foundation')}
+                </motion.p>
                 <motion.div
                     variants={sectionVariants}
                     className="flex flex-wrap gap-2">

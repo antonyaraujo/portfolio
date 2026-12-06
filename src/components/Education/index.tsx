@@ -18,6 +18,10 @@ export function Education() {
                     </li>
                 ))}
             </ul>
+            <div className="border-t border-[#252c3a] pt-6">
+                <h3 className="text-lg font-semibold">{t('education.researchTitle')}</h3>
+                <p className="mt-2 max-w-3xl leading-relaxed text-text/75">{t('education.researchDescription')}</p>
+            </div>
         </section>
     );
 }
