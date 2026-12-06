@@ -253,10 +253,9 @@
     mask-image: linear-gradient(to bottom, transparent, black 22%, black 75%, transparent);
 }
 
-.editorial-texture-interface {
-    object-position: center 46%;
-    filter: grayscale(1) brightness(.42) sepia(1) hue-rotate(178deg) saturate(2);
-    opacity: .75;
+.editorial-texture-wave {
+    object-position: center 67%;
+    opacity: .65;
 }
 
 @media (prefers-reduced-motion: reduce) {

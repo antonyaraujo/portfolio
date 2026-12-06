@@ -1,9 +1,10 @@
 {
     "hero": {
+        "phone": "Phone",
         "greeting": "Hi, my name is",
         "title": "Antony Araújo.",
-        "subtitle": "I build web systems for maps, mobility, and data.",
-        "description": "I’m a software engineer building interactive interfaces and APIs for exploring and visualizing data.",
+        "subtitle": "I build web applications end to end.",
+        "description": "I’m a full-stack software engineer. I build interfaces, APIs, and integrations, with experience ranging from interactive maps to business management tools.",
         "viewProjects": "View projects"
     },
     "navbar":{

@@ -1,9 +1,10 @@
 {
     "hero": {
+        "phone": "Telefone",
         "greeting": "Olá, meu nome é",
         "title": "Antony Araújo.",
-        "subtitle": "Desenvolvo sistemas web para mapas, mobilidade e dados.",
-        "description": "Sou engenheiro de software e desenvolvo interfaces interativas e APIs para consultar e visualizar dados.",
+        "subtitle": "Desenvolvo aplicações web de ponta a ponta.",
+        "description": "Sou engenheiro de software full-stack. Desenvolvo interfaces, APIs e integrações, com experiência em projetos que vão de mapas interativos a ferramentas de gestão.",
         "viewProjects": "Ver projetos"
     },
     "navbar":{
