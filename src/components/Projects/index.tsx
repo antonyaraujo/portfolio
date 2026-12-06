@@ -161,44 +161,44 @@ export function Projects() {
                 onClick={(event) => {
                     if (event.target === event.currentTarget) event.currentTarget.close();
                 }}
-                className="m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto bg-light-background text-text shadow-2xl backdrop:bg-black/70 backdrop:backdrop-blur-sm"
+                className="m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto overscroll-contain rounded-xl border border-slate-300 bg-slate-100 text-slate-900 shadow-2xl backdrop:bg-black/70 backdrop:backdrop-blur-sm"
             >
-                <div className="p-5 sm:p-6">
-                    <div className="mb-4 flex items-start justify-between gap-4">
-                        <h3 id="project-dialog-title" className="text-3xl font-bold">{selectedProject?.title}</h3>
-                        <button
-                            type="button"
-                            aria-label={t('projects.close')}
-                            onClick={() => dialogRef.current?.close()}
-                            className="shrink-0 p-2 hover:bg-light-background"
-                        >
-                            <X size={24} aria-hidden="true" />
-                        </button>
-                    </div>
+                <header className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-slate-300 bg-slate-100 px-5 py-3 sm:px-8">
+                    <h3 id="project-dialog-title" className="py-1.5 text-xl font-bold sm:text-2xl">{selectedProject?.title}</h3>
+                    <button
+                        type="button"
+                        aria-label={t('projects.close')}
+                        onClick={() => dialogRef.current?.close()}
+                        className="grid h-11 w-11 shrink-0 place-items-center rounded-md hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                    >
+                        <X size={22} aria-hidden="true" />
+                    </button>
+                </header>
+                <div className="px-5 py-6 text-base leading-relaxed text-slate-700 sm:px-8">
+                    <p id="project-dialog-description" className="max-w-[68ch]">{selectedProject?.description}</p>
                     {selectedProject?.image && (
-                        <img src={selectedProject.image} alt="" className="max-h-[55dvh] w-full object-contain" />
+                        <img src={selectedProject.image} alt="" className="mt-5 max-h-[38dvh] w-full rounded-lg border border-slate-300 bg-slate-200 object-contain" />
                     )}
-                    <p id="project-dialog-description" className="mt-4 leading-relaxed text-text/80">{selectedProject?.description}</p>
                     {selectedProject && (
-                        <dl className="mt-6 grid gap-4 border-t border-[#303a50] pt-5 sm:grid-cols-2">
+                        <dl className="mt-6 grid gap-5 rounded-lg bg-white p-4 sm:grid-cols-2 sm:p-5">
                             <div>
-                                <dt className="font-semibold text-primary">{t("projects.problem")}</dt>
-                                <dd className="mt-1 leading-relaxed text-text/80">{selectedProject.problem}</dd>
+                                <dt className="font-semibold text-slate-900">{t("projects.problem")}</dt>
+                                <dd className="mt-1">{selectedProject.problem}</dd>
                             </div>
                             {selectedProject.contribution && (
                                 <div>
-                                    <dt className="font-semibold text-primary">{t("projects.contribution")}</dt>
-                                    <dd className="mt-1 leading-relaxed text-text/80">{selectedProject.contribution}</dd>
+                                    <dt className="font-semibold text-slate-900">{t("projects.contribution")}</dt>
+                                    <dd className="mt-1">{selectedProject.contribution}</dd>
                                 </div>
                             )}
                         </dl>
                     )}
                     {selectedProject?.features?.length ? (
-                        <section className="mt-6 border-t border-[#303a50] pt-5" aria-labelledby="project-features-title">
-                            <h4 id="project-features-title" className="font-semibold text-primary">{t("projects.features")}</h4>
-                            <ul className="mt-3 list-disc space-y-2 pl-5 leading-relaxed text-text/80">
+                        <section className="mt-7 border-t border-slate-300 pt-5" aria-labelledby="project-features-title">
+                            <h4 id="project-features-title" className="font-semibold text-slate-900">{t("projects.features")}</h4>
+                            <ul className="mt-3 max-w-[68ch] list-disc space-y-3 pl-5 marker:text-slate-500">
                                 {selectedProject.features.map(({ title, description }) => (
-                                    <li key={title}><strong className="text-text">{title}</strong>{" "}{description}</li>
+                                    <li key={title}><strong className="text-slate-900">{title}</strong>{" "}{description}</li>
                                 ))}
                             </ul>
                         </section>
@@ -211,7 +211,7 @@ export function Projects() {
                             </a>
                         )}
                         {selectedProject?.live && selectedProject.repo && (
-                            <a href={selectedProject.repo} target="_blank" rel="noopener noreferrer" aria-label={t('projects.viewRepository')} className="p-2 hover:bg-light-background">
+                            <a href={selectedProject.repo} target="_blank" rel="noopener noreferrer" aria-label={t('projects.viewRepository')} className="grid h-11 w-11 place-items-center rounded-md hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
                                 <Github size={24} aria-hidden="true" />
                             </a>
                         )}
