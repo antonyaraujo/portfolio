@@ -53,6 +53,7 @@
         "viewDetails": "Ver detalhes do projeto",
         "problem": "Problema",
         "contribution": "Minha contribuição",
+        "features": "Funcionalidades",
         "technologies": "Tecnologias utilizadas",
         "title": "Projetos Selecionados",
         "tag": "Projeto em Destaque",
@@ -76,7 +77,14 @@
                 "problem": "Reunir informações de mobilidade urbana de Feira de Santana em um portal acessível ao público.",
                 "contribution": "Atualizei a navegação do portal e contribuí para a experiência de consulta de rotas.",
                 "title": "Observatório de Mobilidade FSA",
-                "description": "Portal dedicado à mobilidade urbana em Feira de Santana.",
+                "description": "O site do Observatório de Mobilidade Urbana de Feira de Santana (ObMobFSA) reúne dados, pesquisas e informações sobre como as pessoas se deslocam na cidade. O Observatório é um coletivo de pesquisadores, ativistas e participantes de movimentos sociais que atua em temas como transporte público, acessibilidade, mobilidade ativa e segurança no trânsito.",
+                "features": [
+                    { "title": "Monitoramento do transporte coletivo em tempo real.", "description": "Mapa com a localização dos ônibus, suas linhas e paradas." },
+                    { "title": "Indicadores de mobilidade.", "description": "Painéis para acompanhar dados e entender os problemas de mobilidade da cidade." },
+                    { "title": "Biblioteca pública.", "description": "Estudos, relatórios e outros documentos disponíveis para consulta." },
+                    { "title": "Notícias, eventos e pesquisas.", "description": "Divulgação de informações sobre mobilidade urbana e políticas públicas." },
+                    { "title": "Atuação do Observatório.", "description": "Apresentação dos eixos de atuação, da equipe e dos canais de contato com o coletivo." }
+                ],
                 "icon": "/icons/obmob.png",
                 "image": "/projects/obmob.png",
                 "live": "https://observatoriomobilidadefsa.com.br/"
@@ -86,7 +94,14 @@
                 "problem": "Ajudar quem usa ônibus em Feira de Santana a escolher um trajeto entre a origem e o destino e entender onde embarcar e fazer conexões.",
                 "contribution": "Trabalhei no cálculo de trajetos por sentido da linha, na precisão da localização no mapa e na recuperação do mapa quando o estilo falha.",
                 "title": "PegaBus",
-                "description": "Consulta de rotas de ônibus em Feira de Santana, no Observatório de Mobilidade FSA.",
+                "description": "O PegaBus (/rotas) é o planejador de viagens de ônibus do Observatório de Mobilidade de Feira de Santana. Ele ajuda o passageiro a escolher uma linha, encontrar o ponto de embarque e acompanhar o trajeto até o destino.",
+                "features": [
+                    { "title": "Planejamento da viagem.", "description": "Permite escolher origem e destino por endereço, GPS, clique no mapa ou atalhos para locais como terminais, UEFS e Boulevard Shopping." },
+                    { "title": "Comparação de trajetos.", "description": "Apresenta opções de viagem com estimativas de duração, caminhada e tempo a bordo." },
+                    { "title": "Orientação passo a passo.", "description": "Mostra onde embarcar, onde trocar de linha quando houver integração e onde descer." },
+                    { "title": "Mapa interativo.", "description": "Exibe o percurso do ônibus, os trechos a pé, as paradas e os veículos com GPS ativo." },
+                    { "title": "Informações durante a viagem.", "description": "Reúne previsões de chegada, condições de trânsito e relatos sobre o serviço." }
+                ],
                 "image": "/projects/pegabus.png",
                 "icon": "/icons/pegabus.png",
                 "live": "https://www.observatoriomobilidadefsa.com.br/pt/rotas"
@@ -137,24 +152,7 @@
     },
     "stacks": {
         "title": "Tecnologias",
-        "foundation": "Minha base técnica reúne lógica de programação, bancos de dados, redes, segurança e criptografia. Também estudei concorrência, sinais e sistemas, arquitetura de computadores e de sistemas, padrões de projeto, engenharia de software, TDD e testes unitários.",
-        "items": [
-            { "stack": "React.js" },
-            { "stack": "Next.js" },
-            { "stack": "TypeScript" },
-            { "stack": "Node.js" },
-            { "stack": "PHP (Laravel)" },
-            { "stack": "Java" },
-            { "stack": "SQL (MySQL)" },
-            { "stack": "REST APIs" },
-            { "stack": "HTML5" },
-            { "stack": "CSS3" },
-            { "stack": "Tailwind CSS" },
-            { "stack": "Git" },
-            { "stack": "Docker" },
-            { "stack": "Jest" },
-            { "stack": "Cypress" }
-        ]
+        "foundation": "Minha base técnica reúne lógica de programação, bancos de dados, redes, segurança e criptografia. Também estudei concorrência, sinais e sistemas, arquitetura de computadores e de sistemas, padrões de projeto, engenharia de software, TDD e testes unitários."
     },
     "interests": {
         "title": "Além da programação",

@@ -53,6 +53,7 @@
         "viewDetails": "View project details",
         "problem": "Problem",
         "contribution": "My contribution",
+        "features": "Features",
         "technologies": "Technologies used",
         "title": "Projects",
         "tag": "Featured Project",
@@ -76,7 +77,14 @@
                 "problem": "Give the public one place to find urban mobility information for Feira de Santana.",
                 "contribution": "I updated the portal navigation and contributed to the route lookup experience.",
                 "title": "Observatório de Mobilidade FSA",
-                "description": "A portal dedicated to urban mobility in Feira de Santana.",
+                "description": "The Feira de Santana Urban Mobility Observatory (ObMobFSA) website brings together data, research, and information about how people get around the city. The Observatory is a collective of researchers, activists, and social movement participants working on public transit, accessibility, active mobility, and road safety.",
+                "features": [
+                    { "title": "Real-time transit monitoring.", "description": "A map showing bus locations, routes, and stops." },
+                    { "title": "Mobility indicators.", "description": "Dashboards for tracking data and understanding the city's mobility challenges." },
+                    { "title": "Public library.", "description": "Studies, reports, and other documents available to browse." },
+                    { "title": "News, events, and research.", "description": "Updates on urban mobility and public policy." },
+                    { "title": "The Observatory's work.", "description": "An overview of its focus areas, team, and ways to contact the collective." }
+                ],
                 "icon": "/icons/obmob.png",
                 "image": "/projects/obmob.png",
                 "live": "https://observatoriomobilidadefsa.com.br/"
@@ -86,7 +94,14 @@
                 "problem": "Help bus riders in Feira de Santana plan a trip between two points and find where to board and transfer.",
                 "contribution": "I worked on routing by direction of travel, improved map location accuracy, and fixed fallback behavior when the map style fails to load.",
                 "title": "PegaBus",
-                "description": "A tool for looking up bus routes in Feira de Santana, part of the FSA Mobility Observatory.",
+                "description": "PegaBus (/rotas) is the Feira de Santana Mobility Observatory’s bus trip planner. It helps riders choose a bus line, find their boarding stop, and follow the route to their destination.",
+                "features": [
+                    { "title": "Trip planning.", "description": "Set your origin and destination by entering an address, using GPS, clicking the map, or choosing shortcuts to places like bus terminals, UEFS, and Boulevard Shopping." },
+                    { "title": "Route comparison.", "description": "Compare trip options by estimated total duration, walking time, and time on board." },
+                    { "title": "Step-by-step directions.", "description": "See where to board, where to transfer if needed, and where to get off." },
+                    { "title": "Interactive map.", "description": "View bus routes, walking segments, stops, and vehicles with active GPS tracking." },
+                    { "title": "Information during the trip.", "description": "Find estimated arrivals, traffic conditions, and reports about the service." }
+                ],
                 "image": "/projects/pegabus.png",
                 "icon": "/icons/pegabus.png",
                 "live": "https://www.observatoriomobilidadefsa.com.br/pt/rotas"
@@ -133,24 +148,7 @@
     },
     "stacks": {
         "title": "Skills",
-        "foundation": "My technical foundation covers programming fundamentals, databases, networks, security, and cryptography. I also studied concurrency, signals and systems, computer and systems architecture, design patterns, software engineering, test-driven development, and unit testing.",
-        "items": [
-            { "stack": "React.js" },
-            { "stack": "Next.js" },
-            { "stack": "TypeScript" },
-            { "stack": "Node.js" },
-            { "stack": "PHP (Laravel)" },
-            { "stack": "Java" },
-            { "stack": "SQL (MySQL)" },
-            { "stack": "REST APIs" },
-            { "stack": "HTML5" },
-            { "stack": "CSS3" },
-            { "stack": "Tailwind CSS" },
-            { "stack": "Git" },
-            { "stack": "Docker" },
-            { "stack": "Jest" },
-            { "stack": "Cypress" }
-        ]
+        "foundation": "My technical foundation covers programming fundamentals, databases, networks, security, and cryptography. I also studied concurrency, signals and systems, computer and systems architecture, design patterns, software engineering, test-driven development, and unit testing."
     },
     "interests": {
         "title": "Outside programming",

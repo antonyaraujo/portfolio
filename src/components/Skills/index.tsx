@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { motion, Variants } from "framer-motion";
+import { stacks } from "../../constants/stacks";
 
 export function Skills() {
     const { t } = useTranslation();
@@ -17,9 +18,6 @@ export function Skills() {
         visible: { y: 0, opacity: 1, transition: { duration: 0.5 } },
     };
 
-    const skillsData = t('stacks.items', { returnObjects: true });
-    const skills = Array.isArray(skillsData) ? skillsData : [];
-
     return (
         <section id="skills" className="editorial-shell editorial-section">
             <motion.div
@@ -36,12 +34,13 @@ export function Skills() {
                 <motion.p variants={itemVariants} className="mb-6 max-w-3xl leading-relaxed text-text/75">
                     {t('stacks.foundation')}
                 </motion.p>
-                <motion.div
+                <motion.ul
                     variants={sectionVariants}
                     className="flex flex-wrap gap-2">
-                    {skills.map((item: { stack: string }, index: number) => (
-                        <motion.div
-                            key={index}
+                    {stacks.map(({ stack, icone: Icon }) => (
+                        <motion.li
+                            key={stack}
+                            title={stack}
                             variants={itemVariants}
                             whileHover={{
                                 scale: 1.1,
@@ -50,11 +49,12 @@ export function Skills() {
                                 boxShadow: "0 0 15px rgba(0, 255, 149, 0.2)",
                                 transition: { duration: 0.3 }
                             }}
-                            className="border border-[#303a50] px-4 py-2 text-sm text-text">
-                            {item.stack}
-                        </motion.div>
+                            className="grid h-12 w-12 place-items-center border border-[#303a50] text-text">
+                            <Icon size={24} aria-hidden="true" />
+                            <span className="sr-only">{stack}</span>
+                        </motion.li>
                     ))}
-                </motion.div>
+                </motion.ul>
             </motion.div>
         </section>
     );

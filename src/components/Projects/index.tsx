@@ -36,6 +36,7 @@ type Project = {
     description: string;
     problem: string;
     contribution?: string;
+    features?: { title: string; description: string }[];
     icon?: string;
     image?: string;
     live?: string;
@@ -192,6 +193,16 @@ export function Projects() {
                             )}
                         </dl>
                     )}
+                    {selectedProject?.features?.length ? (
+                        <section className="mt-6 border-t border-[#303a50] pt-5" aria-labelledby="project-features-title">
+                            <h4 id="project-features-title" className="font-semibold text-primary">{t("projects.features")}</h4>
+                            <ul className="mt-3 list-disc space-y-2 pl-5 leading-relaxed text-text/80">
+                                {selectedProject.features.map(({ title, description }) => (
+                                    <li key={title}><strong className="text-text">{title}</strong>{" "}{description}</li>
+                                ))}
+                            </ul>
+                        </section>
+                    ) : null}
                     <div className="mt-5 flex flex-wrap items-center gap-4">
                         {(selectedProject?.live || selectedProject?.repo) && (
                             <a href={selectedProject.live || selectedProject.repo} target="_blank" rel="noopener noreferrer" className="editorial-button">
