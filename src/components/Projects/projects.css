@@ -1,3 +1,26 @@
+.project-feature {
+    border: 1px solid #3a5585;
+    background: linear-gradient(120deg, #14284c, #0a1429 78%);
+}
+
+.project-feature-copy {
+    position: relative;
+    padding-top: 1.4rem;
+}
+
+.project-feature-copy::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: .65rem;
+    background:
+        radial-gradient(circle, #f5bc62 0 3px, transparent 3.5px) left center / .65rem .65rem no-repeat,
+        radial-gradient(circle, #92b5ff 0 3px, transparent 3.5px) right center / .65rem .65rem no-repeat,
+        linear-gradient(#5378c7, #5378c7) center / calc(100% - .65rem) 1px no-repeat;
+    content: "";
+}
+
 .project-card {
     perspective: 1000px;
 }

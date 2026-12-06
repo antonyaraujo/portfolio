@@ -163,7 +163,8 @@
     width: .52rem;
     height: .52rem;
     margin-right: .65rem;
-    background: #86adff;
+    border-radius: 50%;
+    background: #f5bc62;
     content: "";
 }
 
@@ -186,20 +187,32 @@
 
 
 .hero {
-    background: radial-gradient(ellipse 36rem 19rem at 100% 98%, #10265a9e, transparent 75%);
+    background: linear-gradient(90deg, #080f20 0%, #080f20f5 28%, #080f20b8 46%, transparent 76%);
 }
 
 .hero-copy {
-    padding-top: clamp(6.5rem, 9vw, 8rem);
-    padding-bottom: clamp(2.75rem, 6vw, 5rem);
+    padding-top: clamp(7rem, 12vw, 11rem);
+    padding-bottom: clamp(4rem, 9vw, 8rem);
 }
 
 .hero h1 {
-    font-size: clamp(2.25rem, 5vw, 4.75rem);
-    font-weight: 700;
-    letter-spacing: -.065em;
-    line-height: 1.05;
-    text-wrap: balance;
+    max-width: 13ch;
+    font-size: clamp(3rem, 8vw, 7.5rem);
+    font-weight: 800;
+    letter-spacing: -.075em;
+    line-height: .96;
+}
+
+.hero h1::before {
+    display: block;
+    width: 5rem;
+    height: .75rem;
+    margin-bottom: 1.25rem;
+    background:
+        radial-gradient(circle, #f5bc62 0 4px, transparent 4.5px) left center / .75rem .75rem no-repeat,
+        radial-gradient(circle, #92b5ff 0 3px, transparent 3.5px) right center / .75rem .75rem no-repeat,
+        linear-gradient(#5888ff, #5888ff) center / calc(100% - .75rem) 1px no-repeat;
+    content: "";
 }
 
 .hero-role {
@@ -239,11 +252,33 @@
 .editorial-button {
     padding-inline: 1rem;
     color: white;
-    background: #204bc8;
+    background: #244fd4;
+    border-radius: .5rem;
 }
 
 .editorial-button:hover { background: #285de9; }
 .editorial-link:hover { color: #86adff; }
+
+.trajectory-stop {
+    position: relative;
+    border-inline-start: 1px solid #5378c7;
+    padding-inline-start: 1.5rem;
+}
+
+.trajectory-stop::before {
+    position: absolute;
+    inset-block-start: 2rem;
+    inset-inline-start: 0;
+    width: .65rem;
+    height: .65rem;
+    transform: translateX(-50%);
+    border: 2px solid #101b34;
+    border-radius: 50%;
+    background: #92b5ff;
+    content: "";
+}
+
+.trajectory-stop:first-child::before { background: #f5bc62; }
 
 .editorial-texture {
     display: block;
@@ -276,11 +311,11 @@
     top: 50%;
     width: clamp(30rem, 72vw, 78rem);
     transform: translateY(-50%);
-    opacity: .64;
+    opacity: .88;
     mask-image: radial-gradient(ellipse at 62% 51%, black 13%, #000b 43%, transparent 72%);
 }
 
-.site-map-base { opacity: .72; }
+.site-map-base { opacity: .82; }
 
 .site-map-track,
 .site-map-route {
@@ -304,6 +339,11 @@
     stroke-width: 1.4;
 }
 
+.site-map-points circle:first-child,
+.site-map-points circle:last-child {
+    fill: #f5bc62;
+}
+
 @keyframes site-map-travel {
     to { stroke-dashoffset: -70; }
 }
@@ -316,9 +356,13 @@
 }
 
 @media (max-width: 767px) {
+    .hero {
+        background: linear-gradient(90deg, #080f20f5, #080f20d9 68%, #080f2080);
+    }
+
     .site-map-art {
         right: -10rem;
-        opacity: .4;
+        opacity: .55;
     }
 }
 
