@@ -123,9 +123,9 @@ export function Projects() {
                      {t('projects.title')}
                 </motion.h2>
                 {editorialProjects.map(({ project, index }) => (
-                    <motion.article id={"project-" + project.id} key={project.id} variants={itemVariants} className="project-feature mb-10 grid items-center gap-6 rounded-xl p-4 sm:p-6 md:grid-cols-[3fr_2fr] md:gap-9">
-                        <img src={project.image} alt="" loading="lazy" className="w-full rounded-lg border border-blue-200/20" />
-                        <div className="project-feature-copy">
+                    <motion.article id={"project-" + project.id} key={project.id} variants={itemVariants} className="mb-10 grid items-center gap-6 py-6 md:grid-cols-[2fr_1fr] md:gap-9">
+                        <img src={project.image} alt="" loading="lazy" className="w-full rounded-lg" />
+                        <div>
                             <h3 className="text-4xl font-bold tracking-tight sm:text-5xl">{project.title}</h3>
                             <p className="mt-3 max-w-sm leading-relaxed text-text/75">{project.description}</p>
                             <ProjectTechnologies project={project} label={t("projects.technologies")} />
@@ -164,7 +164,7 @@ export function Projects() {
                 className="project-dialog m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto overscroll-contain rounded-xl border border-slate-300 bg-slate-100 text-slate-900 shadow-2xl backdrop:bg-black/70 backdrop:backdrop-blur-sm"
             >
                 <header className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-slate-300 bg-slate-100 px-5 py-3 sm:px-8">
-                    <h3 id="project-dialog-title" className="py-1.5 text-xl font-bold text-blue-950 sm:text-2xl">{selectedProject?.title}</h3>
+                    <h3 id="project-dialog-title" className="py-1.5 text-xl font-bold sm:text-2xl">{selectedProject?.title}</h3>
                     <button
                         type="button"
                         aria-label={t('projects.close')}
@@ -195,7 +195,7 @@ export function Projects() {
                     )}
                     {selectedProject?.features?.length ? (
                         <section className="mt-7 border-t border-slate-300 pt-5" aria-labelledby="project-features-title">
-                            <h4 id="project-features-title" className="font-semibold text-blue-950">{t("projects.features")}</h4>
+                            <h4 id="project-features-title" className="font-semibold text-slate-900">{t("projects.features")}</h4>
                             <ul className="mt-3 max-w-[68ch] list-disc space-y-3 pl-5 marker:text-slate-500">
                                 {selectedProject.features.map(({ title, description }) => (
                                     <li key={title}><strong className="text-slate-900">{title}</strong>{" "}{description}</li>

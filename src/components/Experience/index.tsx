@@ -40,7 +40,7 @@ export function Experience() {
                                 boxShadow: '0 0 25px rgba(88, 136, 255, 0.24)',
                                 transition: { duration: 0.3 }
                             }}
-                            className="trajectory-stop border-t border-[#252c3a] py-6">
+                            className="border-t border-[#252c3a] py-6">
                             <div className="flex flex-col md:flex-row justify-between gap-2 mb-3">
                                 <h3 className="text-xl font-semibold text-text">{item.position}</h3>
                                 <p className="text-sm text-primary">{item.date}</p>
