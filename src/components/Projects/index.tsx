@@ -129,7 +129,7 @@ export function Projects() {
                             <h3 className="text-4xl font-bold tracking-tight sm:text-5xl">{project.title}</h3>
                             <p className="mt-3 max-w-sm leading-relaxed text-text/75">{project.description}</p>
                             <ProjectTechnologies project={project} label={t("projects.technologies")} />
-                            <button type="button" className="editorial-button mt-5" aria-haspopup="dialog" onClick={() => openProject(index)}>
+                            <button type="button" className="editorial-button mt-5 rounded-lg" aria-haspopup="dialog" onClick={() => openProject(index)}>
                                 {t("projects.viewDetails")} <ArrowUpRight size={17} aria-hidden="true" />
                             </button>
                         </div>
@@ -161,7 +161,7 @@ export function Projects() {
                 onClick={(event) => {
                     if (event.target === event.currentTarget) event.currentTarget.close();
                 }}
-                className="m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto overscroll-contain rounded-xl border border-slate-300 bg-slate-100 text-slate-900 shadow-2xl backdrop:bg-black/70 backdrop:backdrop-blur-sm"
+                className="project-dialog m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto overscroll-contain rounded-xl border border-slate-300 bg-slate-100 text-slate-900 shadow-2xl backdrop:bg-black/70 backdrop:backdrop-blur-sm"
             >
                 <header className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-slate-300 bg-slate-100 px-5 py-3 sm:px-8">
                     <h3 id="project-dialog-title" className="py-1.5 text-xl font-bold sm:text-2xl">{selectedProject?.title}</h3>
@@ -169,7 +169,7 @@ export function Projects() {
                         type="button"
                         aria-label={t('projects.close')}
                         onClick={() => dialogRef.current?.close()}
-                        className="grid h-11 w-11 shrink-0 place-items-center rounded-md hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                        className="grid h-11 w-11 shrink-0 place-items-center rounded-lg hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
                     >
                         <X size={22} aria-hidden="true" />
                     </button>
@@ -205,13 +205,13 @@ export function Projects() {
                     ) : null}
                     <div className="mt-5 flex flex-wrap items-center gap-4">
                         {(selectedProject?.live || selectedProject?.repo) && (
-                            <a href={selectedProject.live || selectedProject.repo} target="_blank" rel="noopener noreferrer" className="editorial-button">
+                            <a href={selectedProject.live || selectedProject.repo} target="_blank" rel="noopener noreferrer" className="editorial-button rounded-lg">
                                 {t('projects.viewProject')}
                                 <ExternalLink size={18} aria-hidden="true" />
                             </a>
                         )}
                         {selectedProject?.live && selectedProject.repo && (
-                            <a href={selectedProject.repo} target="_blank" rel="noopener noreferrer" aria-label={t('projects.viewRepository')} className="grid h-11 w-11 place-items-center rounded-md hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                            <a href={selectedProject.repo} target="_blank" rel="noopener noreferrer" aria-label={t('projects.viewRepository')} className="grid h-11 w-11 place-items-center rounded-lg hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
                                 <Github size={24} aria-hidden="true" />
                             </a>
                         )}

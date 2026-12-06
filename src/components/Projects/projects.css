@@ -28,3 +28,35 @@
         transition: none;
     }
 }
+
+@media (forced-colors: none) {
+    .project-dialog {
+        scrollbar-width: thin;
+        scrollbar-color: #64748b #f1f5f9;
+    }
+
+    @supports selector(::-webkit-scrollbar) {
+        .project-dialog {
+            scrollbar-width: auto;
+            scrollbar-color: auto;
+        }
+
+        .project-dialog::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        .project-dialog::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+
+        .project-dialog::-webkit-scrollbar-thumb {
+            border: 2px solid #f1f5f9;
+            border-radius: 999px;
+            background-color: #64748b;
+        }
+
+        .project-dialog::-webkit-scrollbar-thumb:hover {
+            background-color: #475569;
+        }
+    }
+}
