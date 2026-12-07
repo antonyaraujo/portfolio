@@ -60,3 +60,60 @@
         }
     }
 }
+
+.featured-project,
+.project-tile {
+    border: 1px solid #303a50;
+    border-radius: 1.25rem;
+    background: #101a2f;
+}
+
+.featured-project {
+    display: grid;
+    align-items: center;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: clamp(1rem, 4vw, 3rem);
+    margin-bottom: 1.25rem;
+    padding: clamp(.65rem, 2vw, 1.25rem);
+    background: linear-gradient(125deg, #172b55, #101a2f 70%);
+}
+
+.featured-project-image {
+    width: 100%;
+    border-radius: .85rem;
+}
+
+.featured-project-copy {
+    padding: clamp(.5rem, 2vw, 1.25rem);
+}
+
+.project-tile {
+    min-width: 0;
+    padding: .6rem;
+}
+
+.project-tile:focus-within {
+    border-color: #86adff;
+}
+
+.project-tile-copy {
+    padding: .75rem .5rem .5rem;
+}
+
+.project-tile-copy h3 {
+    font-size: 1rem;
+    font-weight: 650;
+}
+
+.project-card-front {
+    background:
+        radial-gradient(circle at 50% 50%, #243f76, transparent 72%),
+        repeating-linear-gradient(135deg, #5271ad26 0 1px, transparent 1px 16px),
+        #162b56;
+}
+
+@media (max-width: 767px) {
+    .featured-project {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

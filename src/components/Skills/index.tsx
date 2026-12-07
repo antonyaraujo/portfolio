@@ -36,22 +36,15 @@ export function Skills() {
                 </motion.p>
                 <motion.ul
                     variants={sectionVariants}
-                    className="flex flex-wrap gap-2">
+                    className="skills-grid">
                     {stacks.map(({ stack, icone: Icon }) => (
                         <motion.li
                             key={stack}
                             title={stack}
                             variants={itemVariants}
-                            whileHover={{
-                                scale: 1.1,
-                                y: -5,
-                                backgroundColor: "rgba(0, 255, 149, 0.1)",
-                                boxShadow: "0 0 15px rgba(0, 255, 149, 0.2)",
-                                transition: { duration: 0.3 }
-                            }}
-                            className="grid h-12 w-12 place-items-center border border-[#303a50] text-text">
+                            className="skill-tile">
                             <Icon size={24} aria-hidden="true" />
-                            <span className="sr-only">{stack}</span>
+                            <span>{stack}</span>
                         </motion.li>
                     ))}
                 </motion.ul>

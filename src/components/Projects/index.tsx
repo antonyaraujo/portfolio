@@ -123,9 +123,9 @@ export function Projects() {
                      {t('projects.title')}
                 </motion.h2>
                 {editorialProjects.map(({ project, index }) => (
-                    <motion.article id={"project-" + project.id} key={project.id} variants={itemVariants} className="mb-10 grid items-center gap-6 py-6 md:grid-cols-[2fr_1fr] md:gap-9">
-                        <img src={project.image} alt="" loading="lazy" className="w-full rounded-lg" />
-                        <div>
+                    <motion.article id={"project-" + project.id} key={project.id} variants={itemVariants} className="featured-project">
+                        <img src={project.image} alt="" loading="lazy" className="featured-project-image" />
+                        <div className="featured-project-copy">
                             <h3 className="text-4xl font-bold tracking-tight sm:text-5xl">{project.title}</h3>
                             <p className="mt-3 max-w-sm leading-relaxed text-text/75">{project.description}</p>
                             <ProjectTechnologies project={project} label={t("projects.technologies")} />
@@ -137,7 +137,7 @@ export function Projects() {
                 ))}
                 <div className="grid grid-cols-1 gap-x-4 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
                     {projects.map((project, index) => !editorialProjects.some((feature) => feature.index === index) && (
-                        <motion.div key={project.id} variants={itemVariants}>
+                        <motion.div key={project.id} variants={itemVariants} className="project-tile">
                             <button
                                 type="button"
                                 aria-label={project.title}
@@ -147,7 +147,10 @@ export function Projects() {
                             >
                                 <ProjectArtwork project={project} />
                             </button>
-                            <ProjectTechnologies project={project} label={t("projects.technologies")} />
+                            <div className="project-tile-copy">
+                                <h3>{project.title}</h3>
+                                <ProjectTechnologies project={project} label={t("projects.technologies")} />
+                            </div>
                         </motion.div>
                     ))}
                 </div>

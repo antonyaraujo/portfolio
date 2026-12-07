@@ -22,15 +22,16 @@ export default function App() {
         <Hero />
         <Projects />
         <Experience />
-        <Education />
-        <Skills />
-        <section className="editorial-shell editorial-section" aria-labelledby="interests-title">
-          <h2 id="interests-title" className="editorial-heading">{t('interests.title')}</h2>
-          <p className="max-w-3xl leading-relaxed text-text/75">{t('interests.description')}</p>
-        </section>
-        <img className="editorial-texture editorial-texture-wave" src="/portfolio-blue-wave.png" alt="" width={1920} height={1080} loading="lazy" decoding="async" />
+        <div className="profile-grid editorial-shell">
+          <Education />
+          <Skills />
+          <section className="profile-interests editorial-section" aria-labelledby="interests-title">
+            <h2 id="interests-title" className="editorial-heading">{t('interests.title')}</h2>
+            <p className="max-w-3xl leading-relaxed text-text/75">{t('interests.description')}</p>
+          </section>
+        </div>
         <Contact />
-        <footer className="editorial-shell flex flex-wrap items-center justify-between gap-4 border-t border-[#252c3a] py-6 text-sm text-text/75">
+        <footer className="site-footer editorial-shell flex flex-wrap items-center justify-between gap-4 border-t border-[#252c3a] py-6 text-sm text-text/75">
           <a href="#top" className="hover:text-primary">antony.dev</a>
           <a href="https://www.openstreetmap.org/copyright" className="text-xs text-text/65 hover:text-primary">
             © OpenStreetMap contributors
