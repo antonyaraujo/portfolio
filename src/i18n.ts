@@ -6,7 +6,7 @@ import pt from "./locales/pt.json";
 
 i18n.use(initReactI18next).init({
     lng: "pt",
-    fallbackLng: "en",
+    fallbackLng: "pt",
     resources: {
         en: { translation: en },
         pt: { translation: pt },
