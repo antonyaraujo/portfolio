@@ -10,7 +10,7 @@ import { Skills } from "./components/Skills";
 import { SocialLinks } from "./components/SocialLinks";
 
 export default function App() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
 
   return (
     <>
@@ -25,7 +25,9 @@ export default function App() {
         <div className="profile-grid editorial-shell">
           <Education />
           <Skills />
-          <section className="profile-interests editorial-section" aria-labelledby="interests-title">
+          <section id="interests" className="profile-interests editorial-section" aria-labelledby="interests-title">
+            <img src="/tordo.svg" width="92" height="92" className="float-right ml-4 mb-3 w-16 sm:w-24"
+              alt={i18n.resolvedLanguage === "pt" ? "Tordo de Jogos Vorazes" : "The Hunger Games Mockingjay"} />
             <h2 id="interests-title" className="editorial-heading">{t('interests.title')}</h2>
             <p className="max-w-3xl leading-relaxed text-text/75">{t('interests.description')}</p>
           </section>

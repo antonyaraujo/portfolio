@@ -4,42 +4,46 @@
     overflow: hidden;
     border-radius: .5rem;
 }
+.map-window { container-type: inline-size; }
 .map-stop {
     position: absolute;
-    transform: translate(-50%, -50%);
-    width: 24px;
-    height: 24px;
+    display: flex;
+    align-items: center;
+    height: 36px;
+    transform: translate(-8px, -50%);
+    gap: 4px;
+    font-size: clamp(10px, 3.2cqw, 13px);
+    font-weight: 600;
+}
+.map-stop[data-side="left"] {
+    flex-direction: row-reverse;
+    transform: translate(calc(-100% + 8px), -50%);
+}
+.map-stop::before {
+    content: "";
+    width: 16px;
+    height: 16px;
+    border-radius: 50% 50% 50% 0;
+    transform: translateY(-9px) rotate(-45deg);
+    background: var(--mint);
+    border: 3px solid #14211e;
+    box-shadow: 0 0 0 1px var(--mint);
 }
 .map-stop span {
-    display: block;
-    margin: auto;
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    border: 2px solid #096b54;
-    background: white;
-}
-.map-stop .terminal { width: 17px; height: 17px; border-width: 3px; }
-.map-stop:is(:hover, :focus-visible, [aria-pressed=true]) { z-index: 1; }
-.map-stop:is(:hover, :focus-visible, [aria-pressed=true]) span {
-    background: #14211e;
-    border-color: white;
-    box-shadow: 0 0 0 4px var(--mint), 0 0 0 10px #75e0be40;
-}
-.district {
-    position: absolute;
-    bottom: .6rem;
-    right: .6rem;
-    display: flex;
-    gap: .5rem;
-    align-items: center;
-    color: #ffe1a0;
-    background: #141d1cf5;
-    padding: .5rem .75rem;
+    padding: .25em .55em;
+    border: 1px solid #75e0be70;
     border-radius: .35rem;
-    font-size: .8rem;
-    pointer-events: none;
+    background: #12201ff5;
+    white-space: nowrap;
 }
+.map-stop:is(:hover, :focus-visible, [data-selected=true]) { z-index: 1; }
+.map-stop:is(:hover, :focus-visible, [data-selected=true]) span {
+    background: var(--mint);
+    color: #14211e;
+}
+.map-tools a { display: inline-flex; align-items: center; color: var(--mint); }
+.map-tools a svg { width: 14px; }
+.site-map a:focus-visible { outline-color: var(--mint); }
 .map-tools {
     display: flex;
     align-items: center;
