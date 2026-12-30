@@ -4,12 +4,12 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#b63512',
-        secondary: '#3268ef',
-        background: '#f6f4eb',
+        primary: '#096b54',
+        secondary: '#096b54',
+        background: '#ffffff',
         'light-background': '#111927',
-        text: '#1b1b18',
-        accent: '#3268ef',
+        text: '#192221',
+        accent: '#096b54',
       },
       fontFamily: {
         sans: ['Inter', 'Helvetica Neue', 'Arial', 'sans-serif'],

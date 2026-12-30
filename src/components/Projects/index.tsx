@@ -64,7 +64,7 @@ export function Projects() {
     const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
     const dialogRef = useRef<HTMLDialogElement>(null);
     const projects = t('projects.items', { returnObjects: true }) as Project[];
-    const editorialProjects = ["pegabus"].flatMap((id) => {
+    const editorialProjects = ["pegabus", "observatorio", "plataformaecope", "buson", "ppbio", "pokedexgo", "willfall"].flatMap((id) => {
         const index = projects.findIndex((project) => project.id === id);
         return index < 0 ? [] : [{ project: projects[index], index }];
     });
@@ -82,41 +82,21 @@ export function Projects() {
                      {t('projects.title')}
                 </h2>
                 {editorialProjects.map(({ project, index }) => (
-                    <article id={"project-" + project.id} key={project.id} className="featured-project">
-                        <img src={project.image} alt="" loading="lazy" className="featured-project-image" />
-                        <div className="featured-project-copy">
-                            <p className="eyebrow">{t("projects.tag")}</p>
-                            <h3 className="text-4xl font-bold tracking-tight sm:text-5xl">{project.title}</h3>
-                            <p className="mt-3 max-w-sm leading-relaxed text-text/75">{project.description}</p>
+                    <article id={"project-" + project.id} key={project.id} className="case-study">
+                        <button className="case-preview" aria-label={project.title} aria-haspopup="dialog" onClick={() => openProject(index)}>
+                            <img src={project.image} loading="lazy" alt={project.title} />
+                        </button>
+                        <div>
+                            <h3>{project.title}</h3>
+                            <p>{project.problem}</p>
+                            {project.contribution && <p>{project.contribution}</p>}
                             <ProjectTechnologies project={project} label={t("projects.technologies")} />
-                            <button type="button" className="editorial-button mt-5 rounded-lg" aria-haspopup="dialog" onClick={() => openProject(index)}>
+                            <button type="button" className="case-link" aria-haspopup="dialog" onClick={() => openProject(index)}>
                                 {t("projects.viewDetails")} <ArrowUpRight size={17} aria-hidden="true" />
                             </button>
                         </div>
                     </article>
                 ))}
-                <div className="grid grid-cols-1 gap-x-4 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
-                    {projects.map((project, index) => !editorialProjects.some((feature) => feature.index === index) && (
-                        <div key={project.id} className="project-tile">
-                            <button
-                                type="button"
-                                aria-label={project.title}
-                                aria-haspopup="dialog"
-                                className="project-card block w-full rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
-                                onClick={() => openProject(index)}
-                            >
-                                <span className="preview">
-                                    <img src={project.image} loading="lazy" alt={project.title}/>
-                                </span>
-                                <span className="tile-title">{project.title}<ArrowUpRight size={22}/></span>
-                            </button>
-                            <div className="project-tile-copy">
-                                <p className="text-sm leading-relaxed text-text/75">{project.problem}</p>
-                                <ProjectTechnologies project={project} label={t("projects.technologies")} />
-                            </div>
-                        </div>
-                    ))}
-                </div>
             </div>
 
             <dialog

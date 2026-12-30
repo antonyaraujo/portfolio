@@ -38,7 +38,7 @@ export function SocialLinks() {
                     whileHover={{
                         scale: 1.2,
                         y: -5,
-                        color: '#b63512',
+                        color: '#096b54',
                         transition: { duration: 0.2 }
                     }}
                     className="text-text/60 hover:text-primary">

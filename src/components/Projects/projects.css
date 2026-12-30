@@ -1,45 +1,41 @@
-.featured-project {
+.case-study {
     display: grid;
-    grid-template-columns: 1.45fr 1fr;
+    grid-template-columns: 1.4fr 1fr;
     align-items: center;
-    gap: clamp(1.5rem,4vw,4rem);
-    padding: clamp(1rem,3vw,3rem);
-    background: #e8e5d9;
-    margin-bottom: 2rem;
+    gap: clamp(1.5rem, 5vw, 5rem);
+    padding-block: clamp(2rem, 4vw, 4rem);
+    border-bottom: 1px solid var(--line);
 }
-.featured-project-image, .preview img {
-    width: 100%;
-    box-shadow: 0 10px 22px #24231b24;
-}
-.project-tile { min-width: 0; }
-.project-card { text-align: left; }
-.preview {
-    display: grid;
-    align-items: center;
-    aspect-ratio: 16/10;
-    padding: 7%;
-    overflow: hidden;
-    background: #deded5;
-}
-.project-tile:nth-child(3n+1) .preview { background: #efd7ca; }
-.project-tile:nth-child(3n+2) .preview { background: #d4dfd9; }
-.preview img { aspect-ratio: 16/9; object-fit: cover; object-position: top; }
-.tile-title {
-    display: flex;
-    justify-content: space-between;
-    gap: .5rem;
-    margin: 1rem 0 .5rem;
-    font-size: 1.25rem;
+.case-study:first-of-type { padding-top: 0; }
+.case-study h3 {
     font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: -.04em;
+    font-size: clamp(1.6rem, 2.6vw, 2.4rem);
+    letter-spacing: -.045em;
+    line-height: 1.15;
 }
-.tile-title svg { flex: none; }
-.project-card:hover { color: var(--accent); }
-@media(prefers-reduced-motion:no-preference) {
-    .preview img { transition: transform .35s; }
-    .project-card:hover img { transform: scale(1.08); }
+.case-study p { color: #495754; line-height: 1.6; margin-block: .9rem; }
+.case-preview {
+    background: #edf3f1;
+    padding: 5%;
+    border-radius: .4rem;
 }
+.case-preview img {
+    width: 100%;
+    max-height: 24rem;
+    object-fit: contain;
+    filter: drop-shadow(0 6px 10px #10241e17);
+}
+.case-preview:hover { background: #dcece6; }
+.case-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    color: var(--accent);
+    min-height: 44px;
+    margin-top: .8rem;
+    font-weight: 600;
+}
+.case-link:hover { text-decoration: underline; text-underline-offset: .3em; }
 @media(max-width:767px) {
-    .featured-project { grid-template-columns: minmax(0,1fr); }
+    .case-study { grid-template-columns: minmax(0,1fr); }
 }

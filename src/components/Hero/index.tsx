@@ -1,4 +1,4 @@
-import { Sculpture } from "./Sculpture";
+import { MapBackground } from "../Background/MapBackground";
 import { useTranslation } from "react-i18next";
 import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail, Phone } from "lucide-react";
 
@@ -10,7 +10,7 @@ export function Hero() {
             <div className="hero-layout editorial-shell">
                 <div className="hero-copy">
                     <p className="eyebrow">{t('hero.profession')}</p>
-                    <h1 id="hero-title">Antony <br/><em>Araújo</em><span>.</span></h1>
+                    <h1 id="hero-title">{t('hero.title').replace(/\.$/, '')}</h1>
                     <p className="hero-role">{t('hero.subtitle')}</p>
                     <p className="hero-description">{t('hero.description')}</p>
                     <div className="hero-actions">
@@ -36,7 +36,13 @@ export function Hero() {
                         </a>
                     </div>
                 </div>
-                <Sculpture />
+                <figure>
+                    <MapBackground />
+                    <figcaption>
+                        <a href="#project-pegabus">Feira de Santana, BA · PegaBus <ArrowDown size={14} /></a>
+                        <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a>
+                    </figcaption>
+                </figure>
             </div>
         </section>
     );

@@ -18,7 +18,7 @@ const routeStops = [
 export function MapBackground() {
     return (
         <div className="site-map" aria-hidden="true">
-            <svg className="site-map-art" viewBox="0 0 640 656" focusable="false">
+            <svg className="site-map-art" viewBox="0 45 640 535" focusable="false">
                 <image href="/feira-de-santana-map.svg" width="640" height="656" className="site-map-base" />
                 <path className="site-map-track" d={route} />
                 <path className="site-map-route" d={route} />
