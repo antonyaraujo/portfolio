@@ -64,7 +64,9 @@ export function Projects() {
     const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
     const dialogRef = useRef<HTMLDialogElement>(null);
     const projects = t('projects.items', { returnObjects: true }) as Project[];
-    const editorialProjects = ["pegabus", "observatorio", "plataformaecope", "buson", "ppbio", "pokedexgo", "willfall"].flatMap((id) => {
+    const featuredIndex = projects.findIndex(project => project.id === "pegabus");
+    const featured = projects[featuredIndex];
+    const cards = ["observatorio", "plataformaecope", "buson", "ppbio", "pokedexgo", "willfall"].flatMap((id) => {
         const index = projects.findIndex((project) => project.id === id);
         return index < 0 ? [] : [{ project: projects[index], index }];
     });
@@ -81,22 +83,39 @@ export function Projects() {
                 <h2 className="editorial-heading">
                      {t('projects.title')}
                 </h2>
-                {editorialProjects.map(({ project, index }) => (
-                    <article id={"project-" + project.id} key={project.id} className="case-study">
-                        <button className="case-preview" aria-label={project.title} aria-haspopup="dialog" onClick={() => openProject(index)}>
-                            <img src={project.image} loading="lazy" alt={project.title} />
+                {featured && (
+                    <article id="project-pegabus" className="case-study">
+                        <button className="case-preview" aria-label={featured.title} aria-haspopup="dialog" onClick={() => openProject(featuredIndex)}>
+                            <img src={featured.image} loading="lazy" alt={featured.title} />
                         </button>
                         <div>
-                            <h3>{project.title}</h3>
-                            <p>{project.problem}</p>
-                            {project.contribution && <p>{project.contribution}</p>}
-                            <ProjectTechnologies project={project} label={t("projects.technologies")} />
-                            <button type="button" className="case-link" aria-haspopup="dialog" onClick={() => openProject(index)}>
+                            <h3>{featured.title}</h3>
+                            <p>{featured.problem}</p>
+                            {featured.contribution && <p>{featured.contribution}</p>}
+                            <ProjectTechnologies project={featured} label={t("projects.technologies")} />
+                            <button type="button" className="case-link" aria-haspopup="dialog" onClick={() => openProject(featuredIndex)}>
                                 {t("projects.viewDetails")} <ArrowUpRight size={17} aria-hidden="true" />
                             </button>
                         </div>
                     </article>
-                ))}
+                )}
+                <div className="project-grid">
+                    {cards.map(({ project, index }) => (
+                        <article className="project-card" key={project.id} id={"project-" + project.id}>
+                            <div className="card-preview">
+                                <img src={project.image} loading="lazy" alt="" />
+                            </div>
+                            <h3>
+                                <button type="button" aria-haspopup="dialog" onClick={() => openProject(index)}>
+                                    {project.title}
+                                    <ArrowUpRight size={20} aria-hidden="true" />
+                                </button>
+                            </h3>
+                            <p>{project.problem}</p>
+                            <ProjectTechnologies project={project} label={t("projects.technologies")} />
+                        </article>
+                    ))}
+                </div>
             </div>
 
             <dialog
