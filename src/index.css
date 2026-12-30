@@ -252,8 +252,8 @@
 
 .site-map-art {
     width:100%;
-    aspect-ratio:1.2;
-    mask-image:radial-gradient(ellipse closest-side, black 72%, transparent 138%);
+    height:100%;
+
 }
 .site-map-track, .site-map-route {
     fill:none;
@@ -263,8 +263,6 @@
     stroke-linecap:round;
 }
 .site-map-route { stroke:var(--mint); stroke-width:5; }
-.site-map-points { fill:white; stroke:#096b54; stroke-width:2; }
-.site-map-points :is(:first-child,:last-child) { r:9; stroke-width:4; }
 .hero figcaption {
     display:flex;
     align-items:center;

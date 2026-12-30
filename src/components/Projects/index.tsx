@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 
-import { ArrowUpRight, Github, ExternalLink, Sparkles, X } from 'lucide-react';
+import { ArrowUpRight, Network, Github, ExternalLink, Sparkles, X } from 'lucide-react';
 import { FaJava } from "react-icons/fa";
 import { SiVuedotjs, SiVite, SiReact, SiNextdotjs, SiTurso, SiMapbox, SiContentful, SiLaravel, SiMysql } from "react-icons/si";
 import "./projects.css";
@@ -103,7 +103,11 @@ export function Projects() {
                     {cards.map(({ project, index }) => (
                         <article className="project-card" key={project.id} id={"project-" + project.id}>
                             <div className="card-preview">
-                                <img src={project.image} loading="lazy" alt="" />
+                                <div className="card-logo" aria-hidden="true">
+                                    {project.icon ? <img src={project.icon} alt="" /> : <><Network />{project.title}</>}
+                                </div>
+                                <img className="card-screen" src={project.image} loading="lazy" alt=""
+                                    onError={event => { event.currentTarget.hidden = true; }} />
                             </div>
                             <h3>
                                 <button type="button" aria-haspopup="dialog" onClick={() => openProject(index)}>
