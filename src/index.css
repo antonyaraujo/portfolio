@@ -266,14 +266,13 @@
 .hero figcaption {
     display:flex;
     align-items:center;
-    justify-content:space-between;
+    justify-content:flex-end;
     gap:.7rem;
     flex-wrap:wrap;
     color:#bdceca;
     font-size:.75rem;
     padding-top:1rem;
 }
-.hero figcaption a:first-child { display:flex; align-items:center; gap:.4rem; font-weight:600; }
 .editorial-section { padding-block:clamp(2.5rem,5vw,5rem); }
 .editorial-heading { letter-spacing:-.05em; line-height:1.12; }
 .experience-entry {

@@ -39,7 +39,6 @@ export function Hero() {
                 <figure>
                     <MapBackground />
                     <figcaption>
-                        <a href="#project-pegabus">Feira de Santana, BA · PegaBus <ArrowDown size={14} /></a>
                         <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a>
                     </figcaption>
                 </figure>
