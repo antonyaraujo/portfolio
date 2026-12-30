@@ -26,7 +26,7 @@ export function SocialLinks() {
         <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5, delay: 1.5 }}
+            transition={{ duration: 0.5, delay: 0 }}
             className="flex items-center gap-5">
             {socialLinks.map((link, index) => (
                 <motion.a
@@ -38,7 +38,7 @@ export function SocialLinks() {
                     whileHover={{
                         scale: 1.2,
                         y: -5,
-                        color: '#86adff',
+                        color: '#b63512',
                         transition: { duration: 0.2 }
                     }}
                     className="text-text/60 hover:text-primary">

@@ -1,3 +1,4 @@
+import { Sculpture } from "./Sculpture";
 import { useTranslation } from "react-i18next";
 import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail, Phone } from "lucide-react";
 
@@ -8,7 +9,8 @@ export function Hero() {
         <section id="top" className="hero" aria-labelledby="hero-title">
             <div className="hero-layout editorial-shell">
                 <div className="hero-copy">
-                    <h1 id="hero-title">{t('hero.title')}</h1>
+                    <p className="eyebrow">{t('hero.profession')}</p>
+                    <h1 id="hero-title">Antony <br/><em>Araújo</em><span>.</span></h1>
                     <p className="hero-role">{t('hero.subtitle')}</p>
                     <p className="hero-description">{t('hero.description')}</p>
                     <div className="hero-actions">
@@ -34,9 +36,7 @@ export function Hero() {
                         </a>
                     </div>
                 </div>
-                <div className="hero-art" aria-hidden="true">
-                    <img src="/portfolio-blue-arcs.png" alt="" width={1920} height={1080} fetchPriority="high" />
-                </div>
+                <Sculpture />
             </div>
         </section>
     );

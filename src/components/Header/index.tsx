@@ -15,7 +15,7 @@ export function Header() {
 
     return (
         <header
-            className="site-header fixed inset-x-0 top-0 z-30 border-b border-[#252c3a] bg-background/95 backdrop-blur-md"
+            className="site-header fixed inset-x-0 top-0 z-30 border-b border-black/20 bg-background/95 backdrop-blur-md"
             onKeyDown={(event) => {
                 if (event.key === "Escape" && isMenuOpen) {
                     setIsMenuOpen(false);

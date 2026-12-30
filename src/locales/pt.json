@@ -1,10 +1,11 @@
 {
     "hero": {
+        "profession": "Engenheiro de software full-stack",
         "phone": "Telefone",
         "greeting": "Olá, meu nome é",
         "title": "Antony Araújo.",
         "subtitle": "Desenvolvo aplicações web de ponta a ponta.",
-        "description": "Sou engenheiro de software full-stack e gosto de programar para resolver problemas reais. Já desenvolvi soluções que vão de mapas interativos a ferramentas para provedores de internet gerenciarem seus dispositivos de rede.",
+        "description": "Crio mapas interativos, painéis de dados e ferramentas para provedores de internet gerenciarem dispositivos de rede.",
         "viewProjects": "Ver projetos"
     },
     "navbar":{

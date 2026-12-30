@@ -5,7 +5,7 @@ import en from "./locales/en.json";
 import pt from "./locales/pt.json";
 
 i18n.use(initReactI18next).init({
-    lng: "en",
+    lng: "pt",
     fallbackLng: "en",
     resources: {
         en: { translation: en },
@@ -16,4 +16,5 @@ i18n.use(initReactI18next).init({
     },
 });
 
+i18n.on("languageChanged", language => { document.documentElement.lang = language });
 export default i18n;

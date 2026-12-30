@@ -1,10 +1,11 @@
 {
     "hero": {
+        "profession": "Full-stack software engineer",
         "phone": "Phone",
         "greeting": "Hi, my name is",
         "title": "Antony Araújo.",
         "subtitle": "I build web applications end to end.",
-        "description": "I’m a full-stack software engineer who enjoys writing code to solve real problems. I’ve built everything from interactive maps to tools that help internet service providers manage network devices.",
+        "description": "I build interactive maps, data dashboards and tools that help internet providers manage network devices.",
         "viewProjects": "View projects"
     },
     "navbar":{

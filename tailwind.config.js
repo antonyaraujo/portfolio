@@ -4,11 +4,11 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#86adff',
+        primary: '#b63512',
         secondary: '#3268ef',
-        background: '#08090c',
+        background: '#f6f4eb',
         'light-background': '#111927',
-        text: '#f3f5fa',
+        text: '#1b1b18',
         accent: '#3268ef',
       },
       fontFamily: {
